@@ -66,6 +66,7 @@ Academic project work exploring solar-powered systems and practical renewable-en
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=github,git,vscode&perline=6" alt="GitHub, Git and VS Code" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 </p>
 
@@ -88,9 +89,8 @@ Academic project work exploring solar-powered systems and practical renewable-en
 </p>
 
 
-### Research & Productivity
+### Productivity
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=github,git,vscode&perline=6" alt="GitHub, Git and VS Code" />
   <img src="https://cdn.simpleicons.org/microsoftword/2B579A" height="48" alt="Microsoft Word" />
   <img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" height="48" alt="Microsoft PowerPoint" />
 </p>
