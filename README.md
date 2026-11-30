@@ -22,7 +22,7 @@ I am an Energy Science and Engineering graduate from Khulna University of Engine
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+  
 
 ### Nuclear Reactor Safety
 
@@ -30,8 +30,6 @@ Comparative PCTRAN-based analysis of hot-leg and cold-leg LOCA scenarios in a VV
 
 **Focus:** Reactor safety · Accident analysis · Thermal-hydraulic behaviour
 
-    </td>
-    <td width="50%" valign="top">
 
 ### Biodiesel Production
 
@@ -39,7 +37,7 @@ Research on the production and characterization of biodiesel from blended *Simmo
 
 **Focus:** Feedstock blending · Transesterification · Fuel characterization
 
-    </td>
+
   </tr>
   <tr>
     <td width="50%" valign="top">
@@ -50,16 +48,14 @@ Comparative simulation of building energy performance using different glazing co
 
 **Focus:** Building energy modelling · Energy efficiency · Simulation
 
-    </td>
-    <td width="50%" valign="top">
-
+  
 ### Solar Energy Applications
 
 Academic project work exploring solar-powered systems and practical renewable-energy applications.
 
 **Focus:** Solar energy · System design · Sustainable applications
 
-    </td>
+
   </tr>
 </table>
 
@@ -68,9 +64,9 @@ Academic project work exploring solar-powered systems and practical renewable-en
 | Area | Tools and capabilities |
 |---|---|
 | Programming & analysis | Python · MATLAB · Microsoft Excel |
-| Engineering & simulation | PCTRAN · DesignBuilder |
+| Engineering & simulation | PCTRAN · DesignBuilder · AutoCAD · Revit|
 | Research | Technical writing · Literature review · Data analysis |
-| Productivity | Microsoft Word · PowerPoint |
+| Productivity | Microsoft Word · PowerPoint · Canva |
 
 ## Research Interests
 
@@ -79,8 +75,7 @@ Academic project work exploring solar-powered systems and practical renewable-en
 ## Publication
 
 **Production and Characterization of Biodiesel from Blended *Simmondsia chinensis* and *Sesbania cannabina* Oils**  
-Accepted for presentation/publication at ICMIEE 2026. A paper link will be added when the proceedings become available.
-
+Accepted for presentation at ICMIEE 2026. 
 ## Current Direction
 
 I am continuing to develop my skills in computational engineering and energy research, with a particular interest in nuclear energy systems, reactor safety, and sustainable energy technologies.
@@ -89,7 +84,7 @@ I am continuing to develop my skills in computational engineering and energy res
 
 - **Portfolio:** [dilshadsultana.github.io/dilshad_portfolio](https://dilshadsultana.github.io/dilshad_portfolio/)
 - **GitHub:** [@DilshadSultana](https://github.com/DilshadSultana)
-- **LinkedIn:** Add your preferred public LinkedIn URL
+- **LinkedIn:** [https://www.linkedin.com/in/dilshad-sultana/]
 
 ---
 
