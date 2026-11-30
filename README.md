@@ -76,9 +76,7 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 **Production and Characterization of Biodiesel from Blended *Simmondsia chinensis* and *Sesbania cannabina* Oils**  
 Accepted for presentation at ICMIEE 2026. 
-## Current Direction
 
-I am continuing to develop my skills in computational engineering and energy research, with a particular interest in nuclear energy systems, reactor safety, and sustainable energy technologies.
 
 ## Connect
 
