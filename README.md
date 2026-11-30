@@ -82,7 +82,7 @@ Accepted for presentation at ICMIEE 2026.
 
 - **Portfolio:** [dilshadsultana.github.io/dilshad_portfolio](https://dilshadsultana.github.io/dilshad_portfolio/)
 - **GitHub:** [@DilshadSultana](https://github.com/DilshadSultana)
-- **LinkedIn:** [https://www.linkedin.com/in/dilshad-sultana/]
+- **LinkedIn:** [@DilshadSultana](https://www.linkedin.com/in/dilshad-sultana/)
 
 ---
 
