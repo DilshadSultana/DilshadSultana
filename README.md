@@ -97,11 +97,6 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 **Research capabilities:** Technical writing · Literature review · Data analysis
 
-
-## Research Interests
-
-`Nuclear Engineering` `Reactor Safety` `Renewable Energy` `Energy Systems` `Thermal Engineering` `Computational Simulation` `Sustainability`
-
 ## Publication
 
 **Production and Characterization of Biodiesel from Blended *Simmondsia chinensis* and *Sesbania cannabina* Oils**  
