@@ -4,11 +4,7 @@
 
 <div align="center">
 
-# Dilshad Sultana
-
 **Energy Science & Engineering · Research · Computational Analysis**
-
-[Portfolio](https://dilshadsultana.github.io/dilshad_portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/dilshad-sultana/) &nbsp;·&nbsp; [GitHub](https://github.com/DilshadSultana)
 
 </div>
 
@@ -78,36 +74,37 @@ Academic project work exploring solar-powered systems and practical renewable-en
 **Programming & Data Analysis**
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB">
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" alt="">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="42" height="42" alt="">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="42" height="42" alt="">
 </p>
 
 **Engineering & Simulation Software**
 
 <p>
-<img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD">
-<img src="https://img.shields.io/badge/Revit-186B9A?style=for-the-badge&logo=autodesk&logoColor=white" alt="Revit">
-<img src="https://img.shields.io/badge/DesignBuilder-236B75?style=for-the-badge" alt="DesignBuilder">
-<img src="https://img.shields.io/badge/PCTRAN-34495E?style=for-the-badge" alt="PCTRAN">
-<img src="https://img.shields.io/badge/OpenMC-1F6FEB?style=for-the-badge" alt="OpenMC">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/autocad/autocad-original.svg" width="42" height="42" alt="">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/revit/revit-original.svg" width="42" height="42" alt="">
+  <img src="https://img.shields.io/badge/-236B75?style=for-the-badge&logo=autodesk&logoColor=white" height="30" alt="">
+  <img src="https://img.shields.io/badge/-34495E?style=for-the-badge&logo=atom&logoColor=white" height="30" alt="">
+  <img src="https://img.shields.io/badge/-1F6FEB?style=for-the-badge&logo=opensourceinitiative&logoColor=white" height="30" alt="">
 </p>
 
 **Development & Operating Systems**
 
 <p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="42" height="42" alt="">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" width="42" height="42" alt="">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="42" height="42" alt="">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" alt="">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" height="42" alt="">
 </p>
 
 **Productivity**
 
 <p>
-<img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" alt="Microsoft Word">
-<img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Microsoft PowerPoint">
+  <img src="https://img.shields.io/badge/-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" height="30" alt="">
+  <img src="https://img.shields.io/badge/-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" height="30" alt="">
+  <img src="https://img.shields.io/badge/-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" height="30" alt="">
 </p>
 
 **Research capabilities:** Technical writing · Literature review · Data analysis
@@ -140,8 +137,8 @@ Accepted for presentation at **ICMIEE 2026**.
   <a href="https://www.linkedin.com/in/dilshad-sultana/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://github.com/DilshadSultana">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <a href="mailto:">
+    <img src="https://img.shields.io/badge/Email-6B7280?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email">
   </a>
 </p>
 
