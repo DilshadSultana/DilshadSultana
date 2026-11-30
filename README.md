@@ -59,14 +59,32 @@ Academic project work exploring solar-powered systems and practical renewable-en
   </tr>
 </table>
 
-## Technical Toolkit
 
-| Area | Tools and capabilities |
-|---|---|
-| Programming & analysis | Python · MATLAB · Microsoft Excel |
-| Engineering & simulation | PCTRAN · DesignBuilder · AutoCAD · Revit|
-| Research | Technical writing · Literature review · Data analysis |
-| Productivity | Microsoft Word · PowerPoint · Canva |
+## Technical Skills
+
+### Programming & Data Analysis
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,matlab&perline=6" alt="Python and MATLAB" />
+  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" height="48" alt="Microsoft Excel" />
+</p>
+
+### Engineering & Simulation
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=autocad&perline=6" alt="AutoCAD" />
+  <img src="https://cdn.simpleicons.org/autodesk/0696D7" height="48" alt="Autodesk — Revit" />
+  <img src="https://img.shields.io/badge/DesignBuilder-Engineering%20Simulation-236B75?style=for-the-badge" alt="DesignBuilder" />
+  <img src="https://img.shields.io/badge/PCTRAN-Reactor%20Simulation-236B75?style=for-the-badge" alt="PCTRAN" />
+</p>
+
+### Research & Productivity
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=github,git,vscode&perline=6" alt="GitHub, Git and VS Code" />
+  <img src="https://cdn.simpleicons.org/microsoftword/2B579A" height="48" alt="Microsoft Word" />
+  <img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" height="48" alt="Microsoft PowerPoint" />
+</p>
+
+**Research capabilities:** Technical writing · Literature review · Data analysis
+
 
 ## Research Interests
 
