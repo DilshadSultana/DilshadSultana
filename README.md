@@ -64,17 +64,35 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ### Programming & Data Analysis
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,matlab&perline=6" alt="Python and MATLAB" />
-  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" height="48" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 </p>
 
-### Engineering & Simulation
+### Engineering & Simulation Software
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=autocad&perline=6" alt="AutoCAD" />
-  <img src="https://cdn.simpleicons.org/autodesk/0696D7" height="48" alt="Autodesk — Revit" />
-  <img src="https://img.shields.io/badge/DesignBuilder-Engineering%20Simulation-236B75?style=for-the-badge" alt="DesignBuilder" />
-  <img src="https://img.shields.io/badge/PCTRAN-Reactor%20Simulation-236B75?style=for-the-badge" alt="PCTRAN" />
+  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Revit-186B9A?style=for-the-badge&logo=autodesk&logoColor=white" />
+  <img src="https://img.shields.io/badge/DesignBuilder-236B75?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PCTRAN-34495E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenMC-1F6FEB?style=for-the-badge" />
 </p>
+
+### Development & Operating Systems
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+### Research & Productivity
+<p align="left">
+  <img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" />
+  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" />
+</p>
+
 
 ### Research & Productivity
 <p align="left">
