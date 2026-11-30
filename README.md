@@ -4,8 +4,6 @@
 
 <div align="center">
 
-# Dilshad Sultana
-
 **Energy Science & Engineering · Research · Computational Analysis**
 
 [Portfolio](https://dilshadsultana.github.io/dilshad_portfolio/) &nbsp;·&nbsp; [GitHub](https://github.com/DilshadSultana) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/dilshad-sultana/)
@@ -25,19 +23,6 @@ My interests span energy systems, nuclear engineering, reactor safety, renewable
 </td>
 <td width="50%" valign="top">
 
-### ◈ AT A GLANCE
-
-| Focus | Areas |
-|:--|:--|
-| Energy | Energy systems · Renewable energy |
-| Nuclear | Reactor safety · Accident analysis |
-| Methods | Research · Simulation · Data analysis |
-| Output | Technical writing · Literature review |
-
-</td>
-</tr>
-</table>
-
 ---
 
 ## 01 / RESEARCH & SELECTED WORK
@@ -46,7 +31,7 @@ My interests span energy systems, nuclear engineering, reactor safety, renewable
 <tr>
 <td width="50%" valign="top">
 
-### ☢️ Nuclear Reactor Safety
+### ☢️ Nuclear Energy & Reactor Technology
 
 Comparative PCTRAN-based analysis of hot-leg and cold-leg LOCA scenarios in a VVER-1200 reactor under station blackout conditions.
 
@@ -57,7 +42,7 @@ Comparative PCTRAN-based analysis of hot-leg and cold-leg LOCA scenarios in a VV
 </td>
 <td width="50%" valign="top">
 
-### 🌱 Biodiesel Production
+### 🌱 Biofuels & Fuel Conversion 
 
 Research on the production and characterization of biodiesel from blended *Simmondsia chinensis* and *Sesbania cannabina* oils.
 
@@ -95,7 +80,7 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ---
 
-## 02 / TECH STACK
+## 02 / TECHICAL SKILLS
 
 <table>
 <tr>
