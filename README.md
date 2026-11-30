@@ -74,37 +74,36 @@ Academic project work exploring solar-powered systems and practical renewable-en
 **Programming & Data Analysis**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" alt="">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="42" height="42" alt="">
-  <img src="https://img.shields.io/badge/-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" height="30" alt="">
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="38" height="38" alt=""/>
+  <img src="https://cdn.simpleicons.org/mathworks/0076A8" width="38" height="38" alt=""/>
+  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="38" height="38" alt=""/>
 </p>
 
 **Engineering & Simulation Software**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/autocad/autocad-original.svg" width="42" height="42" alt="">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/revit/revit-original.svg" width="42" height="42" alt="">
-  <img src="https://img.shields.io/badge/-236B75?style=for-the-badge&logo=autodesk&logoColor=white" height="30" alt="">
-  <img src="https://img.shields.io/badge/-34495E?style=for-the-badge&logo=atom&logoColor=white" height="30" alt="">
-  <img src="https://img.shields.io/badge/-1F6FEB?style=for-the-badge&logo=opensourceinitiative&logoColor=white" height="30" alt="">
+  <img src="https://cdn.simpleicons.org/autodesk/0696D7" width="38" height="38" alt=""/>
+  <img src="https://cdn.simpleicons.org/autodesk/0696D7" width="38" height="38" alt=""/>
+  <img src="https://api.iconify.design/mdi:home-city-outline.svg?color=%23236B75" width="38" height="38" alt=""/>
+  <img src="https://api.iconify.design/mdi:reactor.svg?color=%2334495E" width="38" height="38" alt=""/>
+  <img src="https://api.iconify.design/mdi:atom-variant.svg?color=%231F6FEB" width="38" height="38" alt=""/>
 </p>
 
 **Development & Operating Systems**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="42" height="42" alt="">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" width="42" height="42" alt="">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="42" height="42" alt="">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" alt="">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" height="42" alt="">
+  <img src="https://cdn.simpleicons.org/linux/FCC624" width="38" height="38" alt=""/>
+  <img src="https://cdn.simpleicons.org/ubuntu/E95420" width="38" height="38" alt=""/>
+  <img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="38" height="38" alt=""/>
+  <img src="https://cdn.simpleicons.org/git/F05032" width="38" height="38" alt=""/>
+  <img src="https://cdn.simpleicons.org/github/181717" width="38" height="38" alt=""/>
 </p>
 
 **Productivity**
 
 <p>
-  <img src="https://img.shields.io/badge/-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" height="30" alt="">
-  <img src="https://img.shields.io/badge/-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" height="30" alt="">
-  <img src="https://img.shields.io/badge/-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" height="30" alt="">
+  <img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="38" height="38" alt=""/>
+  <img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" width="38" height="38" alt=""/>
 </p>
 
 **Research capabilities:** Technical writing · Literature review · Data analysis
