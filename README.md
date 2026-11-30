@@ -76,7 +76,7 @@ Academic project work exploring solar-powered systems and practical renewable-en
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" alt="">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="42" height="42" alt="">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="42" height="42" alt="">
+  <img src="https://img.shields.io/badge/-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" height="30" alt="">
 </p>
 
 **Engineering & Simulation Software**
@@ -136,9 +136,6 @@ Accepted for presentation at **ICMIEE 2026**.
   </a>
   <a href="https://www.linkedin.com/in/dilshad-sultana/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:">
-    <img src="https://img.shields.io/badge/Email-6B7280?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email">
   </a>
 </p>
 
