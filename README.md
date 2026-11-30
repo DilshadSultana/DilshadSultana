@@ -73,38 +73,38 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 **Programming & Data Analysis**
 
-<p>
-  <img src="https://cdn.simpleicons.org/python/3776AB" width="38" height="38" alt=""/>
-  <img src="https://cdn.simpleicons.org/mathworks/0076A8" width="38" height="38" alt=""/>
-  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="38" height="38" alt=""/>
-</p>
+<table><tr>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/python/3776AB" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/mathworks/0076A8" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="34" height="34" alt=""/></td>
+</tr></table>
 
 **Engineering & Simulation Software**
 
-<p>
-  <img src="https://cdn.simpleicons.org/autodesk/0696D7" width="38" height="38" alt=""/>
-  <img src="https://cdn.simpleicons.org/autodesk/0696D7" width="38" height="38" alt=""/>
-  <img src="https://api.iconify.design/mdi:home-city-outline.svg?color=%23236B75" width="38" height="38" alt=""/>
-  <img src="https://api.iconify.design/mdi:reactor.svg?color=%2334495E" width="38" height="38" alt=""/>
-  <img src="https://api.iconify.design/mdi:atom-variant.svg?color=%231F6FEB" width="38" height="38" alt=""/>
-</p>
+<table><tr>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/autocad/E51050" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/autodesk/0696D7" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://api.iconify.design/mdi:home-city-outline.svg?color=%23236B75" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://api.iconify.design/mdi:reactor.svg?color=%2334495E" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://api.iconify.design/mdi:atom-variant.svg?color=%231F6FEB" width="34" height="34" alt=""/></td>
+</tr></table>
 
 **Development & Operating Systems**
 
-<p>
-  <img src="https://cdn.simpleicons.org/linux/FCC624" width="38" height="38" alt=""/>
-  <img src="https://cdn.simpleicons.org/ubuntu/E95420" width="38" height="38" alt=""/>
-  <img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="38" height="38" alt=""/>
-  <img src="https://cdn.simpleicons.org/git/F05032" width="38" height="38" alt=""/>
-  <img src="https://cdn.simpleicons.org/github/181717" width="38" height="38" alt=""/>
-</p>
+<table><tr>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/linux/FCC624" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/ubuntu/E95420" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/git/F05032" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/github/181717" width="34" height="34" alt=""/></td>
+</tr></table>
 
 **Productivity**
 
-<p>
-  <img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="38" height="38" alt=""/>
-  <img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" width="38" height="38" alt=""/>
-</p>
+<table><tr>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="34" height="34" alt=""/></td>
+<td align="center" width="70"><img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" width="34" height="34" alt=""/></td>
+</tr></table>
 
 **Research capabilities:** Technical writing · Literature review · Data analysis
 
