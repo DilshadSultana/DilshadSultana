@@ -87,12 +87,6 @@ Academic project work exploring solar-powered systems and practical renewable-en
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-### Research & Productivity
-<p align="left">
-  <img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" />
-  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" />
-</p>
-
 
 ### Research & Productivity
 <p align="left">
