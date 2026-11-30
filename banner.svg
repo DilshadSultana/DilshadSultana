@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#101820"/><stop offset="100%" stop-color="#163b43"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#67e8f9"/><stop offset="100%" stop-color="#5eead4"/></linearGradient>
+</defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+<g stroke="#284d55" stroke-width="1" opacity=".65">
+ <path d="M0 70H1200 M0 140H1200 M0 210H1200 M0 280H1200"/>
+ <path d="M100 0V360 M200 0V360 M300 0V360 M400 0V360 M500 0V360 M600 0V360 M700 0V360 M800 0V360 M900 0V360 M1000 0V360 M1100 0V360"/>
+</g>
+<circle cx="965" cy="185" r="128" fill="none" stroke="#67e8f9" stroke-width="2" opacity=".18"/>
+<circle cx="965" cy="185" r="98" fill="none" stroke="#5eead4" stroke-width="2" opacity=".3"/>
+<g fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+ <path d="M800 225 L860 225 L900 160 L950 160 L990 110 L1060 110"/>
+ <path d="M820 270 L890 270 L930 225 L1000 225 L1040 180 L1100 180"/>
+ <circle cx="860" cy="225" r="7" fill="#67e8f9"/><circle cx="950" cy="160" r="7" fill="#67e8f9"/><circle cx="1060" cy="110" r="7" fill="#5eead4"/>
+</g>
+<text x="72" y="122" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="5" fill="#67e8f9">ENERGY · ENGINEERING · RESEARCH</text>
+<text x="72" y="190" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#f8fafc">Dilshad Sultana</text>
+<text x="72" y="242" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#cbd5e1">Exploring systems. Analyzing problems. Engineering solutions.</text>
+<rect x="72" y="278" width="240" height="5" rx="2.5" fill="url(#accent)"/>
+</svg>
