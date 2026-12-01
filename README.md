@@ -57,7 +57,7 @@ Comparative simulation of building energy performance using different glazing co
 </td>
 <td width="50%" valign="top">
 
-### Solar Energy Applications
+### Solar Applications
 
 Academic project work exploring solar-powered systems and practical renewable-energy applications.
 
@@ -77,15 +77,10 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ### Solar Energy & Applications
 
-Solar-related academic and engineering work will be listed here when its project repository is published.
 
 ### Renewable Energy & Power Systems
 
-Projects in renewable-energy integration, hybrid systems, and power-system analysis will be listed here as dedicated repositories become available.
 
-### Research & Publications
-
-Research manuscripts, supporting datasets, and reproducible analysis will be linked here when their corresponding public repositories are ready.
 
 
 ---
