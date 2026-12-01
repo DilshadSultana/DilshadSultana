@@ -89,62 +89,84 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ### Programming & Scientific Computing
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,matlab&theme=dark" height="56" alt="Python and MATLAB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="56" height="56" alt="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="56" height="56" alt="Pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="56" height="56" alt="Matplotlib" />
-</p>
+<table>
+<tr>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" alt="Python" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="42" height="42" alt="MATLAB" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="42" height="42" alt="NumPy" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="42" height="42" alt="Matplotlib" /></td>
+</tr>
+</table>
 
 ### Nuclear Engineering & Simulation
 
-<p>
-  <img src="https://www.google.com/s2/favicons?domain=openmc.org&sz=128" width="56" height="56" alt="OpenMC" />
-  <img src="https://www.google.com/s2/favicons?domain=openfoam.com&sz=128" width="56" height="56" alt="OpenFOAM" />
-  <img src="https://www.google.com/s2/favicons?domain=ansys.com&sz=128" width="56" height="56" alt="ANSYS Workbench" />
-  <img src="https://www.google.com/s2/favicons?domain=mstsoftware.com&sz=128" width="56" height="56" alt="PCTRAN" />
-</p>
+<table>
+<tr>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=openmc.org&sz=128" width="42" height="42" alt="OpenMC" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=openfoam.com&sz=128" width="42" height="42" alt="OpenFOAM" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=ansys.com&sz=128" width="42" height="42" alt="ANSYS Workbench" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=mstsoftware.com&sz=128" width="42" height="42" alt="PCTRAN" /></td>
+</tr>
+</table>
 
 ### Engineering Design & Modelling
 
-<p>
-  <img src="https://www.google.com/s2/favicons?domain=aspentech.com&sz=128" width="56" height="56" alt="Aspen HYSYS" />
-  <img src="https://www.google.com/s2/favicons?domain=fchart.com&sz=128" width="56" height="56" alt="Engineering Equation Solver" />
-  <img src="https://www.google.com/s2/favicons?domain=arduino.cc&sz=128" width="56" height="56" alt="Arduino" />
-  <img src="https://www.google.com/s2/favicons?domain=siemens.com&sz=128" width="56" height="56" alt="Siemens LOGO! Soft Comfort" />
-  <img src="https://www.google.com/s2/favicons?domain=autodesk.com&sz=128" width="56" height="56" alt="AutoCAD" />
-  <img src="https://www.google.com/s2/favicons?domain=designbuilder.co.uk&sz=128" width="56" height="56" alt="DesignBuilder" />
-  <img src="https://www.google.com/s2/favicons?domain=energyplus.net&sz=128" width="56" height="56" alt="EnergyPlus" />
-  <img src="https://www.google.com/s2/favicons?domain=autodesk.com&sz=128" width="56" height="56" alt="Autodesk Revit" />
-  <img src="https://www.google.com/s2/favicons?domain=tinkercad.com&sz=128" width="56" height="56" alt="Tinkercad" />
-  <img src="https://www.google.com/s2/favicons?domain=solidworks.com&sz=128" width="56" height="56" alt="SOLIDWORKS" />
-</p>
+<table>
+<tr>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=aspentech.com&sz=128" width="42" height="42" alt="Aspen HYSYS" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=fchart.com&sz=128" width="42" height="42" alt="EES" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/arduino/00979D" width="42" height="42" alt="Arduino UNO" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=siemens.com&sz=128" width="42" height="42" alt="Siemens LOGO! Soft Comfort" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=autodesk.com&sz=128" width="42" height="42" alt="AutoCAD" /></td>
+</tr>
+<tr>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=designbuilder.co.uk&sz=128" width="42" height="42" alt="DesignBuilder" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=energyplus.net&sz=128" width="42" height="42" alt="EnergyPlus" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=autodesk.com&sz=128" width="42" height="42" alt="Revit" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=tinkercad.com&sz=128" width="42" height="42" alt="Tinkercad" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=solidworks.com&sz=128" width="42" height="42" alt="SOLIDWORKS" /></td>
+</tr>
+</table>
 
 ### Solar Energy & Applications
 
-<p>
-  <img src="https://www.google.com/s2/favicons?domain=homerenergy.com&sz=128" width="56" height="56" alt="HOMER Pro" />
-  <img src="https://www.google.com/s2/favicons?domain=pvsyst.com&sz=128" width="56" height="56" alt="PVsyst" />
-  <img src="https://www.google.com/s2/favicons?domain=mathworks.com&sz=128" width="56" height="56" alt="Simulink" />
-</p>
+<table>
+<tr>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=homerenergy.com&sz=128" width="42" height="42" alt="HOMER Pro" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=pvsyst.com&sz=128" width="42" height="42" alt="PVsyst" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/mathworks/E16737" width="42" height="42" alt="Simulink" /></td>
+</tr>
+</table>
 
 ### Research & Productivity Tools
 
-<p>
-  <img src="https://www.google.com/s2/favicons?domain=diagrams.net&sz=128" width="56" height="56" alt="draw.io" />
-  <img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=128" width="56" height="56" alt="Microsoft Excel" />
-  <img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=128" width="56" height="56" alt="Microsoft Word" />
-  <img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=128" width="56" height="56" alt="Microsoft PowerPoint" />
-  <img src="https://www.google.com/s2/favicons?domain=canva.com&sz=128" width="56" height="56" alt="Canva" />
-  <img src="https://www.google.com/s2/favicons?domain=overleaf.com&sz=128" width="56" height="56" alt="Overleaf" />
-</p>
+<table>
+<tr>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="42" height="42" alt="draw.io" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="42" height="42" alt="Microsoft Excel" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="42" height="42" alt="Microsoft Word" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" width="42" height="42" alt="Microsoft PowerPoint" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/canva/00C4CC" width="42" height="42" alt="Canva" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/overleaf/47A141" width="42" height="42" alt="Overleaf" /></td>
+</tr>
+</table>
 
 ### Development & Computing Environment
 
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,ubuntu,bash,anaconda&theme=dark" height="56" alt="VS Code, Git, GitHub, Linux, Ubuntu, Bash and Conda" />
-</p>
-
+<table>
+<tr>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/git/F05032" width="42" height="42" alt="Git" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="42" height="42" alt="GitHub" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/linux/FCC624" width="42" height="42" alt="Linux" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/ubuntu/E95420" width="42" height="42" alt="Ubuntu" /></td>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/gnubash/4EAA25" width="42" height="42" alt="Bash" /></td>
+</tr>
+<tr>
+<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/anaconda/44A833" width="42" height="42" alt="Conda" /></td>
+</tr>
+</table>
 ## Publication
 
 **Production and Characterization of Biodiesel from Blended *Simmondsia chinensis* and *Sesbania cannabina* Oils**
