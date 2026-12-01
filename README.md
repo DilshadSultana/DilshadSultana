@@ -87,29 +87,41 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ## Technical Skills & Tools
 
-The badges below highlight tools used in my engineering coursework, research, and computational projects.
-
 ### Programming & Scientific Computing
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white) ![Simulink](https://img.shields.io/badge/Simulink-E16737?style=for-the-badge&logo=mathworks&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=py,matlab&theme=dark" height="48" alt="Python and MATLAB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="48" alt="Matplotlib" />
+</p>
 
 ### Nuclear Engineering & Simulation
 
-![OpenMC](https://img.shields.io/badge/OpenMC-2D6DB5?style=for-the-badge) ![Monte Carlo](https://img.shields.io/badge/Monte_Carlo_Simulation-374151?style=for-the-badge)
+<p>
+  <img src="https://skillicons.dev/icons?i=matlab&theme=dark" height="48" alt="MATLAB" />
+  <img src="https://img.shields.io/badge/OpenMC-20242C?style=for-the-badge&logoColor=white" height="48" alt="OpenMC" />
+  <img src="https://img.shields.io/badge/Simulink-20242C?style=for-the-badge&logo=mathworks&logoColor=white" height="48" alt="Simulink" />
+</p>
 
 ### Engineering Design
 
-![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=autocad&theme=dark" height="48" alt="AutoCAD" />
+</p>
 
 ### Research & Technical Documentation
 
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white) ![Overleaf](https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=latex&theme=dark" height="48" alt="LaTeX" />
+  <img src="https://img.shields.io/badge/Overleaf-20242C?style=for-the-badge&logo=overleaf&logoColor=47A141" height="48" alt="Overleaf" />
+</p>
 
 ### Development & Computing Environment
 
-![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![WSL2](https://img.shields.io/badge/WSL2-4EAA25?style=for-the-badge) ![Conda](https://img.shields.io/badge/Conda-44A833?style=for-the-badge&logo=anaconda&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
-**Research capabilities:** Scientific computing · Reactor-physics modelling · Data analysis · Technical writing · Literature review
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,ubuntu,bash,anaconda&theme=dark" height="48" alt="VS Code, Git, GitHub, Linux, Ubuntu, Bash and Anaconda" />
+</p>
 
 ## Publication
 
