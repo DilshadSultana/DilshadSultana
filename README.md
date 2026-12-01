@@ -73,38 +73,29 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 **Programming & Data Analysis**
 
-<table><tr>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/python/3776AB" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/mathworks/0076A8" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="34" height="34" alt=""/></td>
-</tr></table>
+<p align="left">
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="42" height="42" alt="Python" />
+</p>
 
-**Engineering & Simulation Software**
+**Engineering & Design**
 
-<table><tr>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/autocad/E51050" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/autodesk/0696D7" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://api.iconify.design/mdi:home-city-outline.svg?color=%23236B75" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://api.iconify.design/mdi:reactor.svg?color=%2334495E" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://api.iconify.design/mdi:atom-variant.svg?color=%231F6FEB" width="34" height="34" alt=""/></td>
-</tr></table>
+<p align="left">
+  <img src="https://cdn.simpleicons.org/autocad/E51050" width="42" height="42" alt="AutoCAD" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/autodesk/0696D7" width="42" height="42" alt="Autodesk" />
+</p>
 
 **Development & Operating Systems**
 
-<table><tr>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/linux/FCC624" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/ubuntu/E95420" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/git/F05032" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/github/181717" width="34" height="34" alt=""/></td>
-</tr></table>
-
-**Productivity**
-
-<table><tr>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="34" height="34" alt=""/></td>
-<td align="center" width="70"><img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" width="34" height="34" alt=""/></td>
-</tr></table>
+<p align="left">
+  <img src="https://cdn.simpleicons.org/linux/FCC624" width="42" height="42" alt="Linux" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/ubuntu/E95420" width="42" height="42" alt="Ubuntu" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" width="42" height="42" alt="Git" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/181717" width="42" height="42" alt="GitHub" />
+</p>
 
 **Research capabilities:** Technical writing · Literature review · Data analysis
 
