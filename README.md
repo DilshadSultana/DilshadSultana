@@ -90,59 +90,59 @@ Academic project work exploring solar-powered systems and practical renewable-en
 ### Programming & Scientific Computing
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,matlab&theme=dark" height="48" alt="Python and MATLAB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="48" alt="Matplotlib" />
+  <img src="https://skillicons.dev/icons?i=python,matlab&theme=dark" height="56" alt="Python and MATLAB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="56" height="56" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="56" height="56" alt="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="56" height="56" alt="Matplotlib" />
 </p>
 
 ### Nuclear Engineering & Simulation
 
 <p>
-  <img src="https://img.shields.io/badge/OpenMC-20242C?style=for-the-badge&logoColor=white" height="48" alt="OpenMC logo tile" />
-  <img src="https://img.shields.io/badge/OpenFOAM-20242C?style=for-the-badge&logoColor=white" height="48" alt="OpenFOAM logo tile" />
-  <img src="https://img.shields.io/badge/ANSYS_Workbench-20242C?style=for-the-badge&logo=ansys&logoColor=white" height="48" alt="ANSYS logo tile" />
-  <img src="https://img.shields.io/badge/PCTRAN-20242C?style=for-the-badge&logoColor=white" height="48" alt="PCTRAN logo tile" />
+  <img src="https://www.google.com/s2/favicons?domain=openmc.org&sz=128" width="56" height="56" alt="OpenMC" />
+  <img src="https://www.google.com/s2/favicons?domain=openfoam.com&sz=128" width="56" height="56" alt="OpenFOAM" />
+  <img src="https://www.google.com/s2/favicons?domain=ansys.com&sz=128" width="56" height="56" alt="ANSYS Workbench" />
+  <img src="https://www.google.com/s2/favicons?domain=mstsoftware.com&sz=128" width="56" height="56" alt="PCTRAN" />
 </p>
 
 ### Engineering Design & Modelling
 
 <p>
-  <img src="https://img.shields.io/badge/Aspen_HYSYS-20242C?style=for-the-badge&logoColor=white" height="48" alt="Aspen HYSYS logo tile" />
-  <img src="https://img.shields.io/badge/EES-20242C?style=for-the-badge&logoColor=white" height="48" alt="Engineering Equation Solver logo tile" />
-  <img src="https://skillicons.dev/icons?i=arduino&theme=dark" height="48" alt="Arduino" />
-  <img src="https://img.shields.io/badge/Siemens_LOGO!_Soft_Comfort-20242C?style=for-the-badge&logoColor=white" height="48" alt="Siemens LOGO! Soft Comfort logo tile" />
-  <img src="https://skillicons.dev/icons?i=autocad&theme=dark" height="48" alt="AutoCAD" />
-  <img src="https://img.shields.io/badge/DesignBuilder-20242C?style=for-the-badge&logoColor=white" height="48" alt="DesignBuilder logo tile" />
-  <img src="https://img.shields.io/badge/EnergyPlus-20242C?style=for-the-badge&logoColor=white" height="48" alt="EnergyPlus logo tile" />
-  <img src="https://img.shields.io/badge/Revit-20242C?style=for-the-badge&logo=autodesk&logoColor=white" height="48" alt="Revit logo tile" />
-  <img src="https://img.shields.io/badge/Tinkercad-20242C?style=for-the-badge&logo=autodesk&logoColor=white" height="48" alt="Tinkercad logo tile" />
-  <img src="https://skillicons.dev/icons?i=solidworks&theme=dark" height="48" alt="SOLIDWORKS" />
+  <img src="https://www.google.com/s2/favicons?domain=aspentech.com&sz=128" width="56" height="56" alt="Aspen HYSYS" />
+  <img src="https://www.google.com/s2/favicons?domain=fchart.com&sz=128" width="56" height="56" alt="Engineering Equation Solver" />
+  <img src="https://www.google.com/s2/favicons?domain=arduino.cc&sz=128" width="56" height="56" alt="Arduino" />
+  <img src="https://www.google.com/s2/favicons?domain=siemens.com&sz=128" width="56" height="56" alt="Siemens LOGO! Soft Comfort" />
+  <img src="https://www.google.com/s2/favicons?domain=autodesk.com&sz=128" width="56" height="56" alt="AutoCAD" />
+  <img src="https://www.google.com/s2/favicons?domain=designbuilder.co.uk&sz=128" width="56" height="56" alt="DesignBuilder" />
+  <img src="https://www.google.com/s2/favicons?domain=energyplus.net&sz=128" width="56" height="56" alt="EnergyPlus" />
+  <img src="https://www.google.com/s2/favicons?domain=autodesk.com&sz=128" width="56" height="56" alt="Autodesk Revit" />
+  <img src="https://www.google.com/s2/favicons?domain=tinkercad.com&sz=128" width="56" height="56" alt="Tinkercad" />
+  <img src="https://www.google.com/s2/favicons?domain=solidworks.com&sz=128" width="56" height="56" alt="SOLIDWORKS" />
 </p>
 
 ### Solar Energy & Applications
 
 <p>
-  <img src="https://img.shields.io/badge/HOMER_Pro-20242C?style=for-the-badge&logoColor=white" height="48" alt="HOMER Pro logo tile" />
-  <img src="https://img.shields.io/badge/PVsyst-20242C?style=for-the-badge&logoColor=white" height="48" alt="PVsyst logo tile" />
-  <img src="https://img.shields.io/badge/Simulink-20242C?style=for-the-badge&logo=mathworks&logoColor=white" height="48" alt="Simulink logo tile" />
+  <img src="https://www.google.com/s2/favicons?domain=homerenergy.com&sz=128" width="56" height="56" alt="HOMER Pro" />
+  <img src="https://www.google.com/s2/favicons?domain=pvsyst.com&sz=128" width="56" height="56" alt="PVsyst" />
+  <img src="https://www.google.com/s2/favicons?domain=mathworks.com&sz=128" width="56" height="56" alt="Simulink" />
 </p>
 
 ### Research & Productivity Tools
 
 <p>
-  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" alt="draw.io" />
-  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" height="48" alt="Microsoft Excel" />
-  <img src="https://cdn.simpleicons.org/microsoftword/2B579A" height="48" alt="Microsoft Word" />
-  <img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" height="48" alt="Microsoft PowerPoint" />
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" height="48" alt="Canva" />
-  <img src="https://skillicons.dev/icons?i=latex&theme=dark" height="48" alt="LaTeX and Overleaf" />
+  <img src="https://www.google.com/s2/favicons?domain=diagrams.net&sz=128" width="56" height="56" alt="draw.io" />
+  <img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=128" width="56" height="56" alt="Microsoft Excel" />
+  <img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=128" width="56" height="56" alt="Microsoft Word" />
+  <img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=128" width="56" height="56" alt="Microsoft PowerPoint" />
+  <img src="https://www.google.com/s2/favicons?domain=canva.com&sz=128" width="56" height="56" alt="Canva" />
+  <img src="https://www.google.com/s2/favicons?domain=overleaf.com&sz=128" width="56" height="56" alt="Overleaf" />
 </p>
 
 ### Development & Computing Environment
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,ubuntu,bash,anaconda&theme=dark" height="48" alt="VS Code, Git, GitHub, Linux, Ubuntu, Bash and Conda" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,ubuntu,bash,anaconda&theme=dark" height="56" alt="VS Code, Git, GitHub, Linux, Ubuntu, Bash and Conda" />
 </p>
 
 ## Publication
