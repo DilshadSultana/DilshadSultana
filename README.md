@@ -80,6 +80,8 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ### Renewable Energy & Course Projects
 
+- **[Arduino Multi-Sensor Fire Alarm](https://github.com/DilshadSultana/Arduino-Multi-Sensor-Fire-Alarm)**  
+  Tinkercad-based Arduino Uno course project using MQ-2 gas/smoke sensing, temperature monitoring, an LCD, LED and buzzer. Includes the original circuit and simulation evidence, course report, and an improved firmware draft with a proposed heat-alert extension.
 
 ### Scientific Data Analysis & Visualization
 
