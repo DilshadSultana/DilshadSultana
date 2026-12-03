@@ -89,84 +89,70 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ### Programming & Scientific Computing
 
-<table>
-<tr>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" alt="Python" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="42" height="42" alt="MATLAB" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="42" height="42" alt="NumPy" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="42" height="42" alt="Matplotlib" /></td>
-</tr>
-</table>
+<p>
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/python.svg" width="64" height="64" alt="Python" title="Python" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/matlab.svg" width="64" height="64" alt="MATLAB" title="MATLAB" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/numpy.svg" width="64" height="64" alt="NumPy" title="NumPy" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/pandas.svg" width="64" height="64" alt="Pandas" title="Pandas" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/matplotlib.svg" width="64" height="64" alt="Matplotlib" title="Matplotlib" />
+</p>
 
 ### Nuclear Engineering & Simulation
 
-<table>
-<tr>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=openmc.org&sz=128" width="42" height="42" alt="OpenMC" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=openfoam.com&sz=128" width="42" height="42" alt="OpenFOAM" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=ansys.com&sz=128" width="42" height="42" alt="ANSYS Workbench" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=mstsoftware.com&sz=128" width="42" height="42" alt="PCTRAN" /></td>
-</tr>
-</table>
+<p>
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/openmc.svg" width="64" height="64" alt="OpenMC" title="OpenMC" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/openfoam.svg" width="64" height="64" alt="OpenFOAM" title="OpenFOAM" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/ansys.svg" width="64" height="64" alt="ANSYS Workbench" title="ANSYS Workbench" />
+</p>
+
+<sub>Logo pending: PCTRAN</sub>
 
 ### Engineering Design & Modelling
 
-<table>
-<tr>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=aspentech.com&sz=128" width="42" height="42" alt="Aspen HYSYS" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=fchart.com&sz=128" width="42" height="42" alt="EES" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/arduino/00979D" width="42" height="42" alt="Arduino UNO" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=siemens.com&sz=128" width="42" height="42" alt="Siemens LOGO! Soft Comfort" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=autodesk.com&sz=128" width="42" height="42" alt="AutoCAD" /></td>
-</tr>
-<tr>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=designbuilder.co.uk&sz=128" width="42" height="42" alt="DesignBuilder" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=energyplus.net&sz=128" width="42" height="42" alt="EnergyPlus" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=autodesk.com&sz=128" width="42" height="42" alt="Revit" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=tinkercad.com&sz=128" width="42" height="42" alt="Tinkercad" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=solidworks.com&sz=128" width="42" height="42" alt="SOLIDWORKS" /></td>
-</tr>
-</table>
+<p>
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/hysys.svg" width="64" height="64" alt="Aspen HYSYS" title="Aspen HYSYS" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/ees.svg" width="64" height="64" alt="EES (Engineering Equation Solver)" title="EES (Engineering Equation Solver)" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/arduino.svg" width="64" height="64" alt="Arduino UNO" title="Arduino UNO" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/autocad.svg" width="64" height="64" alt="AutoCAD" title="AutoCAD" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/designbuilder.svg" width="64" height="64" alt="DesignBuilder" title="DesignBuilder" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/energyplus.svg" width="64" height="64" alt="EnergyPlus" title="EnergyPlus" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/revit.svg" width="64" height="64" alt="Revit" title="Revit" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/tinkercad.svg" width="64" height="64" alt="Tinkercad" title="Tinkercad" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/solidworks.svg" width="64" height="64" alt="SOLIDWORKS" title="SOLIDWORKS" />
+</p>
+
+<sub>Logo pending: Siemens LOGO! Soft Comfort</sub>
 
 ### Solar Energy & Applications
 
-<table>
-<tr>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=homerenergy.com&sz=128" width="42" height="42" alt="HOMER Pro" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://www.google.com/s2/favicons?domain=pvsyst.com&sz=128" width="42" height="42" alt="PVsyst" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/mathworks/E16737" width="42" height="42" alt="Simulink" /></td>
-</tr>
-</table>
+<p>
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/homer.svg" width="64" height="64" alt="HOMER Pro" title="HOMER Pro" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/pvsyst.svg" width="64" height="64" alt="PVsyst" title="PVsyst" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/simulink.svg" width="64" height="64" alt="Simulink" title="Simulink" />
+</p>
 
 ### Research & Productivity Tools
 
-<table>
-<tr>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="42" height="42" alt="draw.io" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="42" height="42" alt="Microsoft Excel" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/microsoftword/2B579A" width="42" height="42" alt="Microsoft Word" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/microsoftpowerpoint/B7472A" width="42" height="42" alt="Microsoft PowerPoint" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/canva/00C4CC" width="42" height="42" alt="Canva" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/overleaf/47A141" width="42" height="42" alt="Overleaf" /></td>
-</tr>
-</table>
+<p>
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/drawio.svg" width="64" height="64" alt="draw.io" title="draw.io" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/excel.svg" width="64" height="64" alt="Microsoft Excel" title="Microsoft Excel" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/word.svg" width="64" height="64" alt="Microsoft Word" title="Microsoft Word" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/powerpoint.svg" width="64" height="64" alt="Microsoft PowerPoint" title="Microsoft PowerPoint" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/canva.svg" width="64" height="64" alt="Canva" title="Canva" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/overleaf.svg" width="64" height="64" alt="Overleaf" title="Overleaf" />
+</p>
 
 ### Development & Computing Environment
 
-<table>
-<tr>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/git/F05032" width="42" height="42" alt="Git" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="42" height="42" alt="GitHub" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/linux/FCC624" width="42" height="42" alt="Linux" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/ubuntu/E95420" width="42" height="42" alt="Ubuntu" /></td>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/gnubash/4EAA25" width="42" height="42" alt="Bash" /></td>
-</tr>
-<tr>
-<td bgcolor="#252936" width="64" height="64" align="center" valign="middle"><img src="https://cdn.simpleicons.org/anaconda/44A833" width="42" height="42" alt="Conda" /></td>
-</tr>
-</table>
+<p>
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/vscode.svg" width="64" height="64" alt="Visual Studio Code" title="Visual Studio Code" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/git.svg" width="64" height="64" alt="Git" title="Git" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/github.svg" width="64" height="64" alt="GitHub" title="GitHub" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/linux.svg" width="64" height="64" alt="Linux" title="Linux" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/ubuntu.svg" width="64" height="64" alt="Ubuntu" title="Ubuntu" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/bash.svg" width="64" height="64" alt="Bash" title="Bash" />
+<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/anaconda.svg" width="64" height="64" alt="Anaconda/Conda" title="Anaconda/Conda" />
+</p>
 ## Publication
 
 **Production and Characterization of Biodiesel from Blended *Simmondsia chinensis* and *Sesbania cannabina* Oils**
