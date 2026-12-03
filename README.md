@@ -83,10 +83,10 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ### Scientific Data Analysis & Visualization
 
-- **[Biodiesel Process-Parameter Visualization](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/biodiesel-analysis)**  
+- **[Biodiesel Characterization -Paper Graph](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/biodiesel-analysis)**  
   Comparative visualization of biodiesel-yield values across process parameters using the supplied Mahogany–Castor dataset.
 
-- **[Building Energy Performance Visualization](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/building-energy-analysis)**  
+- **[Building Energy Performance Graph](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/building-energy-analysis)**  
   Visualization of monthly solar gains, cooling electricity consumption, annual cooling demand, and cooling-energy savings across glazing configurations.
 
 
