@@ -77,8 +77,13 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ### Solar Energy & Applications
 
+- **[Building Energy Performance Visualization](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/building-energy-analysis)**  
+  Python-based visualization of monthly solar gains, cooling electricity consumption, annual cooling demand, and cooling-energy savings across glazing configurations.
 
 ### Renewable Energy & Power Systems
+
+- **[Biodiesel Process-Parameter Visualization](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/biodiesel-analysis)**  
+  Comparative plots of KOH- and NaOH-catalysed biodiesel yield across process parameters using the supplied Mahogany–Castor dataset.
 
 
 
