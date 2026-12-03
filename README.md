@@ -83,6 +83,11 @@ Academic project work exploring solar-powered systems and practical renewable-en
 - **[Arduino Multi-Sensor Fire Alarm](https://github.com/DilshadSultana/Arduino-Multi-Sensor-Fire-Alarm)**  
   Tinkercad-based Arduino Uno course project using MQ-2 gas/smoke sensing, temperature monitoring, an LCD, LED and buzzer. Includes the original circuit and simulation evidence, course report, and an improved firmware draft with a proposed heat-alert extension.
 
+### Academic Writing & Technical Documentation
+
+- **[LaTeX Academic Documentation](https://github.com/DilshadSultana/LaTeX-Academic-Documentation)**  
+  A curated set of LaTeX/Overleaf coursework documents covering an Arduino fire-alarm report draft, thermodynamic results presentation, and recuperative Rankine-cycle mathematical modelling. Includes source files and project notes; technical calculations and incomplete drafts are explicitly identified as requiring further review.
+
 ### Scientific Data Analysis & Visualization
 
 - **[Biodiesel Characterization -Paper Graph](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/biodiesel-analysis)**  
