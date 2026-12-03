@@ -78,7 +78,7 @@ Academic project work exploring solar-powered systems and practical renewable-en
 ### Solar Energy & Applications
 
 
-### Renewable Energy & Power Systems
+### Renewable Energy & Course Projects
 
 
 ### Scientific Data Analysis & Visualization
