@@ -192,7 +192,7 @@ Accepted for presentation at **ICMIEE 2026**.
 <img height="190" src="https://github-stats-extended.vercel.app/api?username=DilshadSultana&show_icons=true&hide_rank=true&theme=transparent&hide_border=true&title_color=24476B&icon_color=168C83&text_color=465568" alt="GitHub contribution and repository statistics">
 </td>
 <td width="50%" valign="middle" align="center">
-<img width="520" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DilshadSultana&layout=donut-vertical&card_width=520&langs_count=5&theme=transparent&hide_border=true&title_color=24476B&text_color=465568" alt="Wide doughnut chart with language indicators displayed underneath">
+<img width="520" src="assets/most-used-languages.svg" alt="Automatically updated most-used programming languages donut chart with centered title and readable legend">
 </td>
 </tr>
 </table>
