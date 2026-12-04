@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="410" viewBox="0 0 560 410" role="img" aria-labelledby="title desc">
+<title id="title">Most Used Languages</title>
+<desc id="desc">This chart is generated and refreshed automatically by GitHub Actions.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="280" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#36536d">Most Used Languages</text>
+<circle cx="280" cy="166" r="88" fill="none" stroke="#edf0f2" stroke-width="30"/>
+<text x="280" y="171" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#52606d">Updating chart</text>
+<text x="280" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d">The first automatic update will populate language data.</text>
+</svg>
