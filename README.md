@@ -187,8 +187,8 @@ Accepted for presentation at **ICMIEE 2026**.
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=DilshadSultana&show_icons=true&hide_border=true&bg_color=0D1117&title_color=43C6AC&icon_color=43C6AC&text_color=C9D1D9" alt="GitHub activity and repository statistics">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DilshadSultana&layout=pie&hide_border=true&bg_color=0D1117&title_color=43C6AC&text_color=C9D1D9" alt="Top languages pie chart">
+  <img height="210" src="https://github-stats-extended.vercel.app/api?username=DilshadSultana&show_icons=true&hide_border=true&bg_color=0D1117&title_color=43C6AC&icon_color=43C6AC&text_color=C9D1D9" alt="GitHub activity and repository statistics">
+  <img height="210" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DilshadSultana&layout=donut&card_width=420&langs_count=7&hide_border=true&bg_color=0D1117&title_color=43C6AC&text_color=C9D1D9" alt="Top languages doughnut chart">
 </p>
 ---
 
