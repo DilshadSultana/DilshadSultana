@@ -80,9 +80,9 @@ def make_svg(languages):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
         '<title id="title">Most Used Languages</title>',
         '<desc id="desc">A dynamically updated donut chart of the five most used programming languages across non-fork, non-archived public repositories.</desc>',
-        '<rect width="100%" height="100%" fill="#ffffff"/>',
-        '<text x="280" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#36536d">Most Used Languages</text>',
-        f'<circle cx="{cx}" cy="{cy}" r="{radius}" fill="none" stroke="#edf0f2" stroke-width="{stroke}"/>',
+        '<style>text{transition:fill .15s ease}@media(prefers-color-scheme:dark){.chart-title{fill:#c9d1d9}.chart-label{fill:#c9d1d9}.chart-track{stroke:#30363d}}</style>',
+        '<text class="chart-title" x="280" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#36536d">Most Used Languages</text>',
+        f'<circle class="chart-track" cx="{cx}" cy="{cy}" r="{radius}" fill="none" stroke="#edf0f2" stroke-width="{stroke}"/>',
     ]
 
     offset = 0.0
@@ -107,7 +107,7 @@ def make_svg(languages):
         label = f"{name}  {percentage:.2f}%"
         pieces.extend([
             f'<circle cx="{x}" cy="{y - 5}" r="6" fill="{color}"/>',
-            f'<text x="{x + 15}" y="{y}" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d">{escape(label)}</text>',
+            f'<text x="{x + 15}" y="{y}" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">{escape(label)}</text>',
         ])
 
     pieces.append("</svg>")
