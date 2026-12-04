@@ -80,6 +80,9 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ### Selected Academic Coursework & Energy Projects
 
+- **[Python-Based Energy and Exergy Analysis of a Recuperative Rankine Cycle](https://github.com/DilshadSultana/Python-Based-Energy-and-Exergy-Analysis-of-a-Recuperative-Rankine-Cycle)**  
+  Course-based laboratory analysis using Python and CoolProp to model a recuperative Rankine cycle and evaluate thermodynamic properties, component energy balances, work output, heat transfer, and cycle performance. Presented as academic computational coursework rather than an independent research project.
+
 - **[Arduino Multi-Sensor Fire Alarm](https://github.com/DilshadSultana/Arduino-Multi-Sensor-Fire-Alarm)**  
   Tinkercad-based Arduino Uno course project using MQ-2 gas/smoke sensing, temperature monitoring, an LCD, LED and buzzer. Includes the original circuit and simulation evidence, course report, and an improved firmware draft with a proposed heat-alert extension.
 
