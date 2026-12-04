@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="410" viewBox="0 0 560 410" role="img" aria-labelledby="title desc">
 <title id="title">Most Used Languages</title>
 <desc id="desc">A dynamically updated donut chart of the five most used programming languages across non-fork, non-archived public repositories.</desc>
-<rect width="100%" height="100%" fill="#ffffff"/>
-<text x="280" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#36536d">Most Used Languages</text>
-<circle cx="280" cy="166" r="88" fill="none" stroke="#edf0f2" stroke-width="30"/>
+<style>text{transition:fill .15s ease}@media(prefers-color-scheme:dark){.chart-title{fill:#c9d1d9}.chart-label{fill:#c9d1d9}.chart-track{stroke:#30363d}}</style>
+<text class="chart-title" x="280" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#36536d">Most Used Languages</text>
+<circle class="chart-track" cx="280" cy="166" r="88" fill="none" stroke="#edf0f2" stroke-width="30"/>
 <circle cx="280" cy="166" r="88" fill="none" stroke="#3776AB" stroke-width="30" stroke-dasharray="319.842 233.079" stroke-dashoffset="-0.000" transform="rotate(-90 280 166)"/>
 <circle cx="280" cy="166" r="88" fill="none" stroke="#DA5B0B" stroke-width="30" stroke-dasharray="126.120 426.800" stroke-dashoffset="-319.842" transform="rotate(-90 280 166)"/>
 <circle cx="280" cy="166" r="88" fill="none" stroke="#F1E05A" stroke-width="30" stroke-dasharray="51.030 501.890" stroke-dashoffset="-445.962" transform="rotate(-90 280 166)"/>
 <circle cx="280" cy="166" r="88" fill="none" stroke="#E34F26" stroke-width="30" stroke-dasharray="28.419 524.501" stroke-dashoffset="-496.992" transform="rotate(-90 280 166)"/>
 <circle cx="280" cy="166" r="88" fill="none" stroke="#3D6117" stroke-width="30" stroke-dasharray="27.510 525.411" stroke-dashoffset="-525.411" transform="rotate(-90 280 166)"/>
 <circle cx="88" cy="295" r="6" fill="#3776AB"/>
-<text x="103" y="300" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d">Python  57.85%</text>
+<text x="103" y="300" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">Python  57.85%</text>
 <circle cx="308" cy="295" r="6" fill="#DA5B0B"/>
-<text x="323" y="300" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d">Jupyter Notebook  22.81%</text>
+<text x="323" y="300" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">Jupyter Notebook  22.81%</text>
 <circle cx="88" cy="332" r="6" fill="#F1E05A"/>
-<text x="103" y="337" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d">JavaScript  9.23%</text>
+<text x="103" y="337" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">JavaScript  9.23%</text>
 <circle cx="308" cy="332" r="6" fill="#E34F26"/>
-<text x="323" y="337" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d">HTML  5.14%</text>
+<text x="323" y="337" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">HTML  5.14%</text>
 <circle cx="88" cy="369" r="6" fill="#3D6117"/>
-<text x="103" y="374" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d">TeX  4.98%</text>
+<text x="103" y="374" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">TeX  4.98%</text>
 </svg>
