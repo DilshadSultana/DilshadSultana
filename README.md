@@ -183,8 +183,12 @@ Accepted for presentation at **ICMIEE 2026**.
 ## 05 / GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DilshadSultana&show_icons=true&hide_border=true&bg_color=0D1117&title_color=43C6AC&icon_color=43C6AC&text_color=C9D1D9" alt="">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DilshadSultana&layout=pie&hide_border=true&bg_color=0D1117&title_color=43C6AC&text_color=C9D1D9" alt="">
+  <sub>A visual snapshot of my public GitHub activity and the programming languages represented across my repositories.</sub>
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=DilshadSultana&show_icons=true&hide_border=true&bg_color=0D1117&title_color=43C6AC&icon_color=43C6AC&text_color=C9D1D9" alt="GitHub activity and repository statistics">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DilshadSultana&layout=pie&hide_border=true&bg_color=0D1117&title_color=43C6AC&text_color=C9D1D9" alt="Top languages pie chart">
 </p>
 ---
 
