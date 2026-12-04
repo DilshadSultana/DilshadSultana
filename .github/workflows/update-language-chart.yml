@@ -34,7 +34,7 @@ jobs:
 
       - name: Commit updated chart
         run: |
-          if git diff --quiet -- assets/most-used-languages.svg; then
+          if [ -z "$(git status --porcelain -- assets/most-used-languages.svg)" ]; then
             echo "Language chart is already up to date."
             exit 0
           fi
