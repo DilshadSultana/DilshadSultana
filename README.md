@@ -8,7 +8,7 @@
 
 </div>
 
----
+
 
 ## Academic Profile
 
@@ -102,7 +102,6 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 
 
----
 
 ## Technical Skills & Tools
 
@@ -178,7 +177,7 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 Accepted for presentation at **ICMIEE 2026**.
 
----
+
 
 ## 05 / GitHub Statistics
 
@@ -196,7 +195,7 @@ Accepted for presentation at **ICMIEE 2026**.
 </td>
 </tr>
 </table>
----
+
 
 ## Contact
 
