@@ -4,19 +4,19 @@
 <style>text{transition:fill .15s ease}@media(prefers-color-scheme:dark){.chart-title{fill:#c9d1d9}.chart-label{fill:#c9d1d9}.chart-track{stroke:#30363d}}</style>
 <text class="chart-title" x="280" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#36536d">Most Used Languages</text>
 <circle class="chart-track" cx="280" cy="166" r="88" fill="none" stroke="#edf0f2" stroke-width="30"/>
-<circle cx="280" cy="166" r="88" fill="none" stroke="#3776AB" stroke-width="30" stroke-dasharray="328.023 224.897" stroke-dashoffset="-0.000" transform="rotate(-90 280 166)"/>
-<circle cx="280" cy="166" r="88" fill="none" stroke="#DA5B0B" stroke-width="30" stroke-dasharray="121.693 431.227" stroke-dashoffset="-328.023" transform="rotate(-90 280 166)"/>
-<circle cx="280" cy="166" r="88" fill="none" stroke="#F1E05A" stroke-width="30" stroke-dasharray="49.239 503.682" stroke-dashoffset="-449.716" transform="rotate(-90 280 166)"/>
-<circle cx="280" cy="166" r="88" fill="none" stroke="#E34F26" stroke-width="30" stroke-dasharray="27.421 525.499" stroke-dashoffset="-498.955" transform="rotate(-90 280 166)"/>
-<circle cx="280" cy="166" r="88" fill="none" stroke="#3D6117" stroke-width="30" stroke-dasharray="26.544 526.376" stroke-dashoffset="-526.376" transform="rotate(-90 280 166)"/>
-<circle cx="88" cy="295" r="6" fill="#3776AB"/>
-<text x="103" y="300" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">Python  59.33%</text>
-<circle cx="308" cy="295" r="6" fill="#DA5B0B"/>
-<text x="323" y="300" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">Jupyter Notebook  22.01%</text>
-<circle cx="88" cy="332" r="6" fill="#F1E05A"/>
-<text x="103" y="337" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">JavaScript  8.91%</text>
-<circle cx="308" cy="332" r="6" fill="#E34F26"/>
-<text x="323" y="337" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">HTML  4.96%</text>
+<circle cx="280" cy="166" r="88" fill="none" stroke="#DA5B0B" stroke-width="30" stroke-dasharray="182.205 370.715" stroke-dashoffset="-0.000" transform="rotate(-90 280 166)"/>
+<circle cx="280" cy="166" r="88" fill="none" stroke="#3776AB" stroke-width="30" stroke-dasharray="172.975 379.945" stroke-dashoffset="-182.205" transform="rotate(-90 280 166)"/>
+<circle cx="280" cy="166" r="88" fill="none" stroke="#E34F26" stroke-width="30" stroke-dasharray="84.274 468.646" stroke-dashoffset="-355.180" transform="rotate(-90 280 166)"/>
+<circle cx="280" cy="166" r="88" fill="none" stroke="#F1E05A" stroke-width="30" stroke-dasharray="73.723 479.198" stroke-dashoffset="-439.454" transform="rotate(-90 280 166)"/>
+<circle cx="280" cy="166" r="88" fill="none" stroke="#3D6117" stroke-width="30" stroke-dasharray="39.743 513.177" stroke-dashoffset="-513.177" transform="rotate(-90 280 166)"/>
+<circle cx="88" cy="295" r="6" fill="#DA5B0B"/>
+<text x="103" y="300" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">Jupyter Notebook  32.95%</text>
+<circle cx="308" cy="295" r="6" fill="#3776AB"/>
+<text x="323" y="300" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">Python  31.28%</text>
+<circle cx="88" cy="332" r="6" fill="#E34F26"/>
+<text x="103" y="337" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">HTML  15.24%</text>
+<circle cx="308" cy="332" r="6" fill="#F1E05A"/>
+<text x="323" y="337" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">JavaScript  13.33%</text>
 <circle cx="88" cy="369" r="6" fill="#3D6117"/>
-<text x="103" y="374" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">TeX  4.80%</text>
+<text x="103" y="374" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#52606d" class="chart-label">TeX  7.19%</text>
 </svg>
