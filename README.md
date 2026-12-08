@@ -72,8 +72,6 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ### Nuclear Energy & Reactor Physics
 
-- **[OECD/NEA Sub-phase I — OpenMC Reactivity Study](https://github.com/DilshadSultana/OECD-NEA-OpenMC-Subphase-I)**  
-  A 28-case OpenMC computational study (I.0–I.27) examining reactivity changes associated with burn-up-credit nuclide perturbations in a UO₂ pin-cell model. Includes simulation inputs, stored outputs, analysis scripts, figures, and technical audit documentation.
 
 ### Solar Energy & Applications
 
