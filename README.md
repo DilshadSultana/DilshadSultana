@@ -117,7 +117,7 @@ A KUET group simulation study comparing hot-leg and cold-leg loss-of-coolant acc
 
 **[Fuel-Pin Thermal Behaviour and Point Kinetics](https://github.com/DilshadSultana/Fuel-pin-Kinetics)**
 
-An developing modelling workspace intended to connect fuel-pin thermal behaviour with point-kinetics analysis. The repository currently records the project direction; implementation details and quantitative results will be added as the model is developed and checked.
+An early-stage modelling workspace intended to connect fuel-pin thermal behaviour with point-kinetics analysis. The repository currently records the project direction; implementation details and quantitative results will be added as the model is developed and checked.
 
 **Focus:** Fuel-pin thermal response · Point kinetics · Coupled reactor modelling
 
