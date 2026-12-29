@@ -72,58 +72,39 @@ Academic project work exploring solar-powered systems and practical renewable-en
 
 ### Nuclear Energy and Reactor Physics
 
-My nuclear-energy work focuses on reactor-physics calculations, reactor-system behaviour, accident-scenario analysis, and the operating flexibility of small modular reactors. The four repositories below represent distinct strands of this work, from benchmark-based Monte Carlo modelling to system-level performance studies.
+My nuclear-energy work focuses on reactor-physics calculations, reactor-system behaviour, accident-scenario analysis, and the operating flexibility of small modular reactors. The projects below cover benchmark-based Monte Carlo modelling, system-level performance analysis, and reactor safety studies.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 01 · Monte Carlo Reactor Physics
-
-**[OECD/NEA Burn-up Credit Benchmark — OpenMC](https://github.com/DilshadSultana/OECD-NEA-OpenMC-Subphase-I)**
+### 1. OECD/NEA Burn-up Credit Benchmark — OpenMC
 
 A computational study based on Sub-phase I of the OECD/NEA Burn-up Credit Benchmark Phase VIII. The model examines the reactivity effects of 25 burn-up-credit nuclides in a PWR fuel pin cell using OpenMC and ENDF/B-VIII.0, with results compared against published NEA benchmark values.
 
 **Methods:** OpenMC · Monte Carlo neutron transport · Reactivity analysis · Benchmark comparison
 
-</td>
-<td width="50%" valign="top">
+[View repository](https://github.com/DilshadSultana/OECD-NEA-OpenMC-Subphase-I)
 
-#### 02 · SMR Operating Flexibility
+### 2. SMR Operating Flexibility — BWRX-300-Referenced Load-Following Dispatch Study
 
-**[BWRX-300-Referenced Load-Following Dispatch Study](https://github.com/DilshadSultana/SMR-System-Performance)**
-
-A reproducible Python model investigating how minimum stable output and power-ramp constraints affect the ability of a 300 MWe BWRX-300-referenced unit to follow changing electricity-demand profiles. The study separates published parameter descriptions from modelling assumptions and explicitly defines its system-level validation boundary.
+A reproducible Python model investigating how minimum stable output and power-ramp constraints affect the ability of a 300 MWe BWRX-300-referenced unit to follow changing electricity-demand profiles. The study distinguishes published parameter descriptions from modelling assumptions and defines its system-level validation boundary.
 
 **Methods:** Python · Dynamic dispatch modelling · Sensitivity analysis · Model verification
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+[View repository](https://github.com/DilshadSultana/SMR-System-Performance)
 
-#### 03 · Reactor Safety and Accident Analysis
-
-**[VVER-1200 LOCA and Station Blackout Scenarios — PCTRAN](https://github.com/DilshadSultana/vver1200-loca-sbo-pctran)**
+### 3. VVER-1200 LOCA and Station Blackout Scenarios — PCTRAN
 
 A KUET group simulation study comparing hot-leg and cold-leg loss-of-coolant accident scenarios in a VVER-1200 model under station-blackout conditions. The documented cases examine two break areas and compare selected fuel and cladding temperature responses over the simulated transient.
 
 **Methods:** PCTRAN VVER-1200 · LOCA/SBO scenarios · Transient response · Safety-parameter comparison
 
-</td>
-<td width="50%" valign="top">
+[View repository](https://github.com/DilshadSultana/vver1200-loca-sbo-pctran)
 
-#### 04 · Fuel Behaviour and Reactor Kinetics
+### 4. Fuel-Pin Thermal Behaviour and Point Kinetics
 
-**[Fuel-Pin Thermal Behaviour and Point Kinetics](https://github.com/DilshadSultana/Fuel-pin-Kinetics)**
-
-An early-stage modelling workspace intended to connect fuel-pin thermal behaviour with point-kinetics analysis. The repository currently records the project direction; implementation details and quantitative results will be added as the model is developed and checked.
+An early-stage modelling workspace intended to connect fuel-pin thermal behaviour with point-kinetics analysis. Implementation details and quantitative results will be added as the model is developed and checked.
 
 **Focus:** Fuel-pin thermal response · Point kinetics · Coupled reactor modelling
 
-</td>
-</tr>
-</table>
+[View repository](https://github.com/DilshadSultana/Fuel-pin-Kinetics)
 
 *Scope note: these projects use different levels of modelling. The OpenMC work is a benchmark-oriented neutronics study; the SMR project is a system-level dispatch abstraction; and the PCTRAN work is a simplified simulator-based accident study. None is presented as experimental validation or a substitute for a validated plant safety-analysis code.*
 
