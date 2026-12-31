@@ -62,7 +62,7 @@ My nuclear-related repositories document computational studies, simulation-based
 ### Scientific Data Analysis and Visualization
 
 - **[Biodiesel Characterization Analysis](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/biodiesel-analysis)**  
-  Data visualization of biodiesel-yield values across process parameters using the dataset included in the repository.
+  Data visualization of biodiesel-yield values across process parameters using supplied numerical values; the underlying experimental records are not included in this repository.
 
 - **[Building Energy Performance Analysis](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/building-energy-analysis)**  
   Visualization of solar gains and cooling-energy results across building-glazing configurations.
@@ -79,19 +79,19 @@ Acceptance for presentation is not represented here as publication in conference
 ### Programming and Scientific Computing
 
 <p>
-<img src="assets/skills/python.svg" width="64" height="64" alt="Python" title="Python" />
-<img src="assets/skills/matlab.svg" width="64" height="64" alt="MATLAB" title="MATLAB" />
-<img src="assets/skills/numpy.svg" width="64" height="64" alt="NumPy" title="NumPy" />
-<img src="assets/skills/pandas.svg" width="64" height="64" alt="Pandas" title="Pandas" />
-<img src="assets/skills/matplotlib.svg" width="64" height="64" alt="Matplotlib" title="Matplotlib" />
+<img src="assets/skills/python.svg" width="48" height="48" alt="Python" title="Python" />
+<img src="assets/skills/matlab.svg" width="48" height="48" alt="MATLAB" title="MATLAB" />
+<img src="assets/skills/numpy.svg" width="48" height="48" alt="NumPy" title="NumPy" />
+<img src="assets/skills/pandas.svg" width="48" height="48" alt="Pandas" title="Pandas" />
+<img src="assets/skills/matplotlib.svg" width="48" height="48" alt="Matplotlib" title="Matplotlib" />
 </p>
 
 ### Nuclear Engineering and Simulation
 
 <p>
-<img src="assets/skills/openmc.svg" width="64" height="64" alt="OpenMC" title="OpenMC" />
-<img src="assets/skills/openfoam.svg" width="64" height="64" alt="OpenFOAM" title="OpenFOAM" />
-<img src="assets/skills/ansys.svg" width="64" height="64" alt="ANSYS Workbench" title="ANSYS Workbench" />
+<img src="assets/skills/openmc.svg" width="48" height="48" alt="OpenMC" title="OpenMC" />
+<img src="assets/skills/openfoam.svg" width="48" height="48" alt="OpenFOAM" title="OpenFOAM" />
+<img src="assets/skills/ansys.svg" width="48" height="48" alt="ANSYS Workbench" title="ANSYS Workbench" />
 </p>
 
 <sub>Also used: PCTRAN</sub>
@@ -99,15 +99,15 @@ Acceptance for presentation is not represented here as publication in conference
 ### Engineering Design and Modelling
 
 <p>
-<img src="assets/skills/hysys.svg" width="64" height="64" alt="Aspen HYSYS" title="Aspen HYSYS" />
-<img src="assets/skills/ees.svg" width="64" height="64" alt="EES" title="EES" />
-<img src="assets/skills/arduino.svg" width="64" height="64" alt="Arduino UNO" title="Arduino UNO" />
-<img src="assets/skills/autocad.svg" width="64" height="64" alt="AutoCAD" title="AutoCAD" />
-<img src="assets/skills/designbuilder.svg" width="64" height="64" alt="DesignBuilder" title="DesignBuilder" />
-<img src="assets/skills/energyplus.svg" width="64" height="64" alt="EnergyPlus" title="EnergyPlus" />
-<img src="assets/skills/revit.svg" width="64" height="64" alt="Revit" title="Revit" />
-<img src="assets/skills/tinkercad.svg" width="64" height="64" alt="Tinkercad" title="Tinkercad" />
-<img src="assets/skills/solidworks.svg" width="64" height="64" alt="SOLIDWORKS" title="SOLIDWORKS" />
+<img src="assets/skills/hysys.svg" width="48" height="48" alt="Aspen HYSYS" title="Aspen HYSYS" />
+<img src="assets/skills/ees.svg" width="48" height="48" alt="EES" title="EES" />
+<img src="assets/skills/arduino.svg" width="48" height="48" alt="Arduino UNO" title="Arduino UNO" />
+<img src="assets/skills/autocad.svg" width="48" height="48" alt="AutoCAD" title="AutoCAD" />
+<img src="assets/skills/designbuilder.svg" width="48" height="48" alt="DesignBuilder" title="DesignBuilder" />
+<img src="assets/skills/energyplus.svg" width="48" height="48" alt="EnergyPlus" title="EnergyPlus" />
+<img src="assets/skills/revit.svg" width="48" height="48" alt="Revit" title="Revit" />
+<img src="assets/skills/tinkercad.svg" width="48" height="48" alt="Tinkercad" title="Tinkercad" />
+<img src="assets/skills/solidworks.svg" width="48" height="48" alt="SOLIDWORKS" title="SOLIDWORKS" />
 </p>
 
 <sub>Also used: Siemens LOGO! Soft Comfort</sub>
@@ -115,32 +115,32 @@ Acceptance for presentation is not represented here as publication in conference
 ### Solar Energy and Applications
 
 <p>
-<img src="assets/skills/homer.svg" width="64" height="64" alt="HOMER Pro" title="HOMER Pro" />
-<img src="assets/skills/pvsyst.svg" width="64" height="64" alt="PVsyst" title="PVsyst" />
-<img src="assets/skills/simulink.svg" width="64" height="64" alt="Simulink" title="Simulink" />
+<img src="assets/skills/homer.svg" width="48" height="48" alt="HOMER Pro" title="HOMER Pro" />
+<img src="assets/skills/pvsyst.svg" width="48" height="48" alt="PVsyst" title="PVsyst" />
+<img src="assets/skills/simulink.svg" width="48" height="48" alt="Simulink" title="Simulink" />
 </p>
 
 ### Research and Productivity Tools
 
 <p>
-<img src="assets/skills/drawio.svg" width="64" height="64" alt="draw.io" title="draw.io" />
-<img src="assets/skills/excel.svg" width="64" height="64" alt="Microsoft Excel" title="Microsoft Excel" />
-<img src="assets/skills/word.svg" width="64" height="64" alt="Microsoft Word" title="Microsoft Word" />
-<img src="assets/skills/powerpoint.svg" width="64" height="64" alt="Microsoft PowerPoint" title="Microsoft PowerPoint" />
-<img src="assets/skills/canva.svg" width="64" height="64" alt="Canva" title="Canva" />
-<img src="assets/skills/overleaf.svg" width="64" height="64" alt="Overleaf" title="Overleaf" />
+<img src="assets/skills/drawio.svg" width="48" height="48" alt="draw.io" title="draw.io" />
+<img src="assets/skills/excel.svg" width="48" height="48" alt="Microsoft Excel" title="Microsoft Excel" />
+<img src="assets/skills/word.svg" width="48" height="48" alt="Microsoft Word" title="Microsoft Word" />
+<img src="assets/skills/powerpoint.svg" width="48" height="48" alt="Microsoft PowerPoint" title="Microsoft PowerPoint" />
+<img src="assets/skills/canva.svg" width="48" height="48" alt="Canva" title="Canva" />
+<img src="assets/skills/overleaf.svg" width="48" height="48" alt="Overleaf" title="Overleaf" />
 </p>
 
 ### Development Environment
 
 <p>
-<img src="assets/skills/vscode.svg" width="64" height="64" alt="Visual Studio Code" title="Visual Studio Code" />
-<img src="assets/skills/git.svg" width="64" height="64" alt="Git" title="Git" />
-<img src="assets/skills/github.svg" width="64" height="64" alt="GitHub" title="GitHub" />
-<img src="assets/skills/linux.svg" width="64" height="64" alt="Linux" title="Linux" />
-<img src="assets/skills/ubuntu.svg" width="64" height="64" alt="Ubuntu" title="Ubuntu" />
-<img src="assets/skills/bash.svg" width="64" height="64" alt="Bash" title="Bash" />
-<img src="assets/skills/anaconda.svg" width="64" height="64" alt="Conda" title="Conda" />
+<img src="assets/skills/vscode.svg" width="48" height="48" alt="Visual Studio Code" title="Visual Studio Code" />
+<img src="assets/skills/git.svg" width="48" height="48" alt="Git" title="Git" />
+<img src="assets/skills/github.svg" width="48" height="48" alt="GitHub" title="GitHub" />
+<img src="assets/skills/linux.svg" width="48" height="48" alt="Linux" title="Linux" />
+<img src="assets/skills/ubuntu.svg" width="48" height="48" alt="Ubuntu" title="Ubuntu" />
+<img src="assets/skills/bash.svg" width="48" height="48" alt="Bash" title="Bash" />
+<img src="assets/skills/anaconda.svg" width="48" height="48" alt="Conda" title="Conda" />
 </p>
 
 ## Contact
