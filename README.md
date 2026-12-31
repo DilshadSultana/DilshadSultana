@@ -62,7 +62,7 @@ My nuclear-related repositories document computational studies, simulation-based
 ### Scientific Data Analysis and Visualization
 
 - **[Biodiesel Characterization Analysis](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/biodiesel-analysis)**  
-  Data visualization of biodiesel-yield values across process parameters using the dataset included in the repository.
+  Data visualization of biodiesel-yield values across process parameters using supplied numerical values; the underlying experimental records are not included in this repository.
 
 - **[Building Energy Performance Analysis](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/building-energy-analysis)**  
   Visualization of solar gains and cooling-energy results across building-glazing configurations.
