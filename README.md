@@ -4,169 +4,144 @@
 
 <div align="center">
 
-**Energy Science & Engineering · Research · Computational Analysis**
+**Energy Science & Engineering · Nuclear Energy · Computational Modelling**
 
 </div>
 
-
-
 ## Academic Profile
 
-I am an Energy Science and Engineering graduate from **Khulna University of Engineering & Technology (KUET), Bangladesh**. My academic interests span energy systems, nuclear engineering, reactor safety, renewable energy, and computational analysis. 
+I am a B.Sc. graduate in Energy Science and Engineering from **Khulna University of Engineering & Technology (KUET), Bangladesh**. My current graduate-research direction is **nuclear energy, with a primary interest in small modular reactors (SMRs)**. I also work on reactor-system modelling, transient analysis and hybrid energy applications.
+
 ## Research Interests
 
-- Energy systems and renewable energy
-- Nuclear engineering and reactor safety
-- Computational analysis and engineering simulation
-- Building energy performance and energy efficiency
-- Biofuel production and characterization
+- Small modular reactors and nuclear power systems
+- Reactor-system performance and safety analysis
+- Reactor physics and computational modelling
+- Nuclear–renewable hybrid energy systems
+- Renewable energy and energy storage
 
 ## Research Repositories
 
 ### Nuclear Energy and Reactor Physics
 
-My nuclear-energy work focuses on reactor-physics calculations, reactor-system behaviour, accident-scenario analysis, and the operating flexibility of small modular reactors. The projects below cover benchmark-based Monte Carlo modelling, system-level performance analysis, and reactor safety studies.
+My nuclear-related repositories document computational studies, simulation-based coursework and exploratory models. Each project identifies its modelling scope and limitations.
 
-- **[OECD/NEA Burn-up Credit Benchmark- OpenMC](https://github.com/DilshadSultana/OECD-NEA-OpenMC-Subphase-I)**    
-  **Methods:** OpenMC · Monte Carlo neutron transport · Reactivity analysis · Benchmark comparison
+- **[OECD/NEA Burn-up Credit Benchmark — OpenMC](https://github.com/DilshadSultana/OECD-NEA-OpenMC-Subphase-I)**  
+  OpenMC Monte Carlo modelling, benchmark-case analysis, reactivity calculations and comparison of computational results. The repository documents the nuclear-data and reproducibility limitations.
 
-- **[SMR Operating Flexibility- BWRX-300-Referenced Load-Following Dispatch Study](https://github.com/DilshadSultana/SMR-System-Performance)**   
-  **Methods:** Python · Dynamic dispatch modelling · Sensitivity analysis · Model verification
+- **[SMR System Performance — BWRX-300-Referenced Load-Following Dispatch Study](https://github.com/DilshadSultana/SMR-System-Performance)**  
+  Python-based system-level dispatch modelling, ramp-rate and minimum-output sensitivity studies, automated tests and reproducible outputs. This is a reduced-order dispatch model, not a reactor-physics or plant-safety simulator.
 
-- **[Fuel-Pin Thermal Behaviour and Point Kinetics](https://github.com/DilshadSultana/Fuel-pin-Kinetics)**    
-  **Focus:** Fuel-pin thermal response · Point kinetics · Coupled reactor modelling
+- **[Fuel-Pin Thermal Behaviour and Point Kinetics](https://github.com/DilshadSultana/Fuel-pin-Kinetics)**  
+  Exploratory Python model combining radial fuel-pin heat conduction, six-group point kinetics and Doppler feedback. Input assumptions and validation boundaries are documented.
 
-- **[VVER-1200 LOCA and Station Blackout Scenarios - PCTRAN (ESE 4214)](https://github.com/DilshadSultana/vver1200-loca-sbo-pctran)**  
-  **Methods:** PCTRAN VVER-1200 · LOCA/SBO scenarios · Transient response · Safety-parameter comparison
+- **[VVER-1200 LOCA and Station Blackout Scenarios — PCTRAN](https://github.com/DilshadSultana/vver1200-loca-sbo-pctran)**  
+  Group coursework comparing selected hot-leg and cold-leg LOCA/SBO cases in PCTRAN. Includes the group report, presentation and reported results.
 
-- **[VVER-1200 SBO Operation-Delay Study - PCTRAN (Project ongoing)](https://github.com/DilshadSultana/VVER1200-SBO-Operation-Delay)**  
-  **Methods:** PCTRAN VVER-1200 · Station blackout · Operation-delay analysis · Transient response
+- **[VVER-1200 Extended Station Blackout Transient — PCTRAN](https://github.com/DilshadSultana/VVER1200-SBO-Operation-Delay)**  
+  PCTRAN VVER-1200 extended SBO transient materials and exported simulator data. The current repository does not contain completed operator-recovery-delay cases.
 
-  
-
-### Solar Energy & Applications
+### Solar Energy and Applications
 
 - **[Solar-Powered Portable Power Bank](https://github.com/DilshadSultana/Solar-Powered-Portable-Power-Bank)**  
-  **Focus:** Solar PV · Portable energy storage · Experimental evaluation · Solar-powered USB charging
+  Undergraduate experimental prototype using a small PV panel and battery storage. The repository includes the submitted laboratory report and photographs of the components and experimental arrangements.
 
-### Selected Academic Coursework & Energy Projects
+### Selected Academic Coursework and Engineering Projects
 
-- **[Energetic and Exergetic Performance Analysis of a Recuperative Organic Rankine Cycle by Python (ESE 4116)](https://github.com/DilshadSultana/Python-Based-Energy-and-Exergy-Analysis-of-a-Recuperative-Rankine-Cycle)**  
-  Course-based laboratory analysis using Python and CoolProp to model a recuperative Rankine cycle and evaluate thermodynamic properties, component energy balances, work output, heat transfer, and cycle performance. Presented as academic computational coursework rather than an independent research project.
+- **[Recuperative Rankine Cycle Energy and Exergy Analysis](https://github.com/DilshadSultana/Python-Based-Energy-and-Exergy-Analysis-of-a-Recuperative-Rankine-Cycle)**  
+  Python/CoolProp coursework using water as the working fluid. The submitted report contains thermodynamic consistency issues, which are explicitly documented rather than presented as validated results.
 
-- **[Arduino Multi-Sensor Fire Alarm (ESE 4126)](https://github.com/DilshadSultana/Arduino-Multi-Sensor-Fire-Alarm)**  
-  Tinkercad-based Arduino Uno course project using MQ-2 gas/smoke sensing, temperature monitoring, an LCD, LED and buzzer. Includes the original circuit and simulation evidence, course report, and an improved firmware draft with a proposed heat-alert extension.
+- **[Arduino Multi-Sensor Fire Alarm](https://github.com/DilshadSultana/Arduino-Multi-Sensor-Fire-Alarm)**  
+  Arduino/Tinkercad coursework involving smoke sensing, temperature monitoring and alert outputs.
 
-### Academic Writing & Technical Documentation
+### Academic Writing and Technical Documentation
 
 - **[LaTeX Academic Documentation](https://github.com/DilshadSultana/LaTeX-Academic-Documentation)**  
-  A curated set of LaTeX/Overleaf coursework documents covering an Arduino fire-alarm report draft, thermodynamic results presentation, and recuperative Rankine-cycle mathematical modelling. Includes source files and project notes; technical calculations and incomplete drafts are explicitly identified as requiring further review.
+  LaTeX source files for selected engineering coursework and technical reports.
 
-### Scientific Data Analysis & Visualization
+### Scientific Data Analysis and Visualization
 
-- **[Biodiesel Characterization -Paper Graph](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/biodiesel-analysis)**  
-  Comparative visualization of biodiesel-yield values across process parameters using the supplied Mahogany-Castor dataset.
+- **[Biodiesel Characterization Analysis](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/biodiesel-analysis)**  
+  Data visualization of biodiesel-yield values across process parameters using the dataset included in the repository.
 
-- **[Building Energy Performance Graph](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/building-energy-analysis)**  
-  Visualization of monthly solar gains, cooling electricity consumption, annual cooling demand, and cooling-energy savings across glazing configurations.
+- **[Building Energy Performance Analysis](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/building-energy-analysis)**  
+  Visualization of solar gains and cooling-energy results across building-glazing configurations.
 
+## Conference Work
 
+- **Production and Characterization of Biodiesel from Blended *Simmondsia chinensis* and *Sesbania cannabina* Oils** — accepted for presentation at ICMIEE 2026.
+- **Construction and Performance Evaluation of Solar-Powered Portable Power** — accepted for presentation at ICMIEE 2026.
 
+Acceptance for presentation is not represented here as publication in conference proceedings.
 
+## Technical Skills and Tools
 
-## Technical Skills & Tools
-
-### Programming & Scientific Computing
+### Programming and Scientific Computing
 
 <p>
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/python.svg" width="64" height="64" alt="Python" title="Python" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/matlab.svg" width="64" height="64" alt="MATLAB" title="MATLAB" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/numpy.svg" width="64" height="64" alt="NumPy" title="NumPy" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/pandas.svg" width="64" height="64" alt="Pandas" title="Pandas" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/matplotlib.svg" width="64" height="64" alt="Matplotlib" title="Matplotlib" />
+<img src="assets/skills/python.svg" width="64" height="64" alt="Python" title="Python" />
+<img src="assets/skills/matlab.svg" width="64" height="64" alt="MATLAB" title="MATLAB" />
+<img src="assets/skills/numpy.svg" width="64" height="64" alt="NumPy" title="NumPy" />
+<img src="assets/skills/pandas.svg" width="64" height="64" alt="Pandas" title="Pandas" />
+<img src="assets/skills/matplotlib.svg" width="64" height="64" alt="Matplotlib" title="Matplotlib" />
 </p>
 
-### Nuclear Engineering & Simulation
+### Nuclear Engineering and Simulation
 
 <p>
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/openmc.svg" width="64" height="64" alt="OpenMC" title="OpenMC" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/openfoam.svg" width="64" height="64" alt="OpenFOAM" title="OpenFOAM" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/ansys.svg" width="64" height="64" alt="ANSYS Workbench" title="ANSYS Workbench" />
+<img src="assets/skills/openmc.svg" width="64" height="64" alt="OpenMC" title="OpenMC" />
+<img src="assets/skills/openfoam.svg" width="64" height="64" alt="OpenFOAM" title="OpenFOAM" />
+<img src="assets/skills/ansys.svg" width="64" height="64" alt="ANSYS Workbench" title="ANSYS Workbench" />
 </p>
 
 <sub>Also used: PCTRAN</sub>
 
-### Engineering Design & Modelling
+### Engineering Design and Modelling
 
 <p>
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/hysys.svg" width="64" height="64" alt="Aspen HYSYS" title="Aspen HYSYS" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/ees.svg" width="64" height="64" alt="EES (Engineering Equation Solver)" title="EES (Engineering Equation Solver)" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/arduino.svg" width="64" height="64" alt="Arduino UNO" title="Arduino UNO" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/autocad.svg" width="64" height="64" alt="AutoCAD" title="AutoCAD" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/designbuilder.svg" width="64" height="64" alt="DesignBuilder" title="DesignBuilder" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/energyplus.svg" width="64" height="64" alt="EnergyPlus" title="EnergyPlus" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/revit.svg" width="64" height="64" alt="Revit" title="Revit" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/tinkercad.svg" width="64" height="64" alt="Tinkercad" title="Tinkercad" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/solidworks.svg" width="64" height="64" alt="SOLIDWORKS" title="SOLIDWORKS" />
+<img src="assets/skills/hysys.svg" width="64" height="64" alt="Aspen HYSYS" title="Aspen HYSYS" />
+<img src="assets/skills/ees.svg" width="64" height="64" alt="EES" title="EES" />
+<img src="assets/skills/arduino.svg" width="64" height="64" alt="Arduino UNO" title="Arduino UNO" />
+<img src="assets/skills/autocad.svg" width="64" height="64" alt="AutoCAD" title="AutoCAD" />
+<img src="assets/skills/designbuilder.svg" width="64" height="64" alt="DesignBuilder" title="DesignBuilder" />
+<img src="assets/skills/energyplus.svg" width="64" height="64" alt="EnergyPlus" title="EnergyPlus" />
+<img src="assets/skills/revit.svg" width="64" height="64" alt="Revit" title="Revit" />
+<img src="assets/skills/tinkercad.svg" width="64" height="64" alt="Tinkercad" title="Tinkercad" />
+<img src="assets/skills/solidworks.svg" width="64" height="64" alt="SOLIDWORKS" title="SOLIDWORKS" />
 </p>
 
 <sub>Also used: Siemens LOGO! Soft Comfort</sub>
 
-### Solar Energy & Applications
+### Solar Energy and Applications
 
 <p>
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/homer.svg" width="64" height="64" alt="HOMER Pro" title="HOMER Pro" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/pvsyst.svg" width="64" height="64" alt="PVsyst" title="PVsyst" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/simulink.svg" width="64" height="64" alt="Simulink" title="Simulink" />
+<img src="assets/skills/homer.svg" width="64" height="64" alt="HOMER Pro" title="HOMER Pro" />
+<img src="assets/skills/pvsyst.svg" width="64" height="64" alt="PVsyst" title="PVsyst" />
+<img src="assets/skills/simulink.svg" width="64" height="64" alt="Simulink" title="Simulink" />
 </p>
 
-### Research & Productivity Tools
+### Research and Productivity Tools
 
 <p>
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/drawio.svg" width="64" height="64" alt="draw.io" title="draw.io" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/excel.svg" width="64" height="64" alt="Microsoft Excel" title="Microsoft Excel" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/word.svg" width="64" height="64" alt="Microsoft Word" title="Microsoft Word" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/powerpoint.svg" width="64" height="64" alt="Microsoft PowerPoint" title="Microsoft PowerPoint" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/canva.svg" width="64" height="64" alt="Canva" title="Canva" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/overleaf.svg" width="64" height="64" alt="Overleaf" title="Overleaf" />
+<img src="assets/skills/drawio.svg" width="64" height="64" alt="draw.io" title="draw.io" />
+<img src="assets/skills/excel.svg" width="64" height="64" alt="Microsoft Excel" title="Microsoft Excel" />
+<img src="assets/skills/word.svg" width="64" height="64" alt="Microsoft Word" title="Microsoft Word" />
+<img src="assets/skills/powerpoint.svg" width="64" height="64" alt="Microsoft PowerPoint" title="Microsoft PowerPoint" />
+<img src="assets/skills/canva.svg" width="64" height="64" alt="Canva" title="Canva" />
+<img src="assets/skills/overleaf.svg" width="64" height="64" alt="Overleaf" title="Overleaf" />
 </p>
 
-### Development & Computing Environment
+### Development Environment
 
 <p>
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/vscode.svg" width="64" height="64" alt="Visual Studio Code" title="Visual Studio Code" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/git.svg" width="64" height="64" alt="Git" title="Git" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/github.svg" width="64" height="64" alt="GitHub" title="GitHub" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/linux.svg" width="64" height="64" alt="Linux" title="Linux" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/ubuntu.svg" width="64" height="64" alt="Ubuntu" title="Ubuntu" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/bash.svg" width="64" height="64" alt="Bash" title="Bash" />
-<img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/anaconda.svg" width="64" height="64" alt="Anaconda/Conda" title="Anaconda/Conda" />
+<img src="assets/skills/vscode.svg" width="64" height="64" alt="Visual Studio Code" title="Visual Studio Code" />
+<img src="assets/skills/git.svg" width="64" height="64" alt="Git" title="Git" />
+<img src="assets/skills/github.svg" width="64" height="64" alt="GitHub" title="GitHub" />
+<img src="assets/skills/linux.svg" width="64" height="64" alt="Linux" title="Linux" />
+<img src="assets/skills/ubuntu.svg" width="64" height="64" alt="Ubuntu" title="Ubuntu" />
+<img src="assets/skills/bash.svg" width="64" height="64" alt="Bash" title="Bash" />
+<img src="assets/skills/anaconda.svg" width="64" height="64" alt="Conda" title="Conda" />
 </p>
-## Publication
-
-**Production and Characterization of Biodiesel from Blended *Simmondsia chinensis* and *Sesbania cannabina* Oils**
-
-Accepted for presentation and presented at **ICMIEE 2026**.
-
-
-
-## GitHub Statistics
-
-<p align="center">
-  <sub>A visual snapshot of my public GitHub activity and the programming languages represented across my repositories.</sub>
-</p>
-
-<table align="center">
-<tr>
-<td width="50%" valign="middle" align="center">
-<img height="190" src="https://github-stats-extended.vercel.app/api?username=DilshadSultana&show_icons=true&hide_rank=true&theme=transparent&hide_border=true&title_color=24476B&icon_color=168C83&text_color=465568" alt="GitHub contribution and repository statistics">
-</td>
-<td width="50%" valign="middle" align="center">
-<img width="520" src="assets/most-used-languages.svg" alt="Automatically updated most-used programming languages donut chart with centered title and readable legend">
-</td>
-</tr>
-</table>
-
 
 ## Contact
 
@@ -178,7 +153,7 @@ Accepted for presentation and presented at **ICMIEE 2026**.
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:dilshadsultana6660@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
 
