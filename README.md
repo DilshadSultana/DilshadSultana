@@ -36,6 +36,10 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
   A reproducible Python model investigating how minimum stable output and power-ramp constraints affect the ability of a 300 MWe BWRX-300-referenced unit to follow changing electricity-demand profiles. The study distinguishes published parameter descriptions from modelling assumptions and defines its system-level validation boundary.  
   **Methods:** Python · Dynamic dispatch modelling · Sensitivity analysis · Model verification
 
+- **[Fuel-Pin Thermal Behaviour and Point Kinetics](https://github.com/DilshadSultana/Fuel-pin-Kinetics)**  
+  An early-stage modelling workspace intended to connect fuel-pin thermal behaviour with point-kinetics analysis. Implementation details and quantitative results will be added as the model is developed and checked.  
+  **Focus:** Fuel-pin thermal response · Point kinetics · Coupled reactor modelling
+
 - **[VVER-1200 LOCA and Station Blackout Scenarios — PCTRAN](https://github.com/DilshadSultana/vver1200-loca-sbo-pctran)**  
   A KUET group simulation study comparing hot-leg and cold-leg loss-of-coolant accident scenarios in a VVER-1200 model under station-blackout conditions. The documented cases examine two break areas and compare selected fuel and cladding temperature responses over the simulated transient.  
   **Methods:** PCTRAN VVER-1200 · LOCA/SBO scenarios · Transient response · Safety-parameter comparison
@@ -44,11 +48,7 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
   A PCTRAN-based VVER-1200 station blackout simulation study focused on operation delay and the reactor-system transient response. The repository includes the manuscript, exported simulation data, original plot images, and supporting simulator files.  
   **Methods:** PCTRAN VVER-1200 · Station blackout · Operation-delay analysis · Transient response
 
-- **[Fuel-Pin Thermal Behaviour and Point Kinetics](https://github.com/DilshadSultana/Fuel-pin-Kinetics)**  
-  An early-stage modelling workspace intended to connect fuel-pin thermal behaviour with point-kinetics analysis. Implementation details and quantitative results will be added as the model is developed and checked.  
-  **Focus:** Fuel-pin thermal response · Point kinetics · Coupled reactor modelling
-
-*Scope note: these projects use different levels of modelling. The OpenMC work is a benchmark-oriented neutronics study; the SMR project is a system-level dispatch abstraction; and the PCTRAN work is a simplified simulator-based accident study. None is presented as experimental validation or a substitute for a validated plant safety-analysis code.*
+  
 
 ### Solar Energy & Applications
 
