@@ -36,7 +36,7 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
 - **[Fuel-Pin Thermal Behaviour and Point Kinetics](https://github.com/DilshadSultana/Fuel-pin-Kinetics)**    
   **Focus:** Fuel-pin thermal response · Point kinetics · Coupled reactor modelling
 
-- **[VVER-1200 LOCA and Station Blackout Scenarios - PCTRAN](https://github.com/DilshadSultana/vver1200-loca-sbo-pctran)**  
+- **[VVER-1200 LOCA and Station Blackout Scenarios - PCTRAN (ESE 4214)](https://github.com/DilshadSultana/vver1200-loca-sbo-pctran)**  
   **Methods:** PCTRAN VVER-1200 · LOCA/SBO scenarios · Transient response · Safety-parameter comparison
 
 - **[VVER-1200 SBO Operation-Delay Study - PCTRAN (Project ongoing)](https://github.com/DilshadSultana/VVER1200-SBO-Operation-Delay)**  
