@@ -12,8 +12,7 @@
 
 ## Academic Profile
 
-I am an Energy Science and Engineering graduate from **Khulna University of Engineering & Technology (KUET), Bangladesh**. My academic interests span energy systems, nuclear engineering, reactor safety, renewable energy, and computational analysis. I approach engineering questions through research, simulation, and data-driven investigation.
-
+I am an Energy Science and Engineering graduate from **Khulna University of Engineering & Technology (KUET), Bangladesh**. My academic interests span energy systems, nuclear engineering, reactor safety, renewable energy, and computational analysis. 
 ## Research Interests
 
 - Energy systems and renewable energy
