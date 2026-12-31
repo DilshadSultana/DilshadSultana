@@ -52,6 +52,9 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
 
 ### Solar Energy & Applications
 
+- **[Solar-Powered Portable Power Bank](https://github.com/DilshadSultana/Solar-Powered-Portable-Power-Bank)**  
+  An undergraduate experimental prototype developed for ESE 3202, integrating a mini photovoltaic panel, lithium-ion battery cells, and a USB Type-C power-bank module. The project documents the prototype assembly and experimental observations, including sunlight conditions, battery-percentage changes, output voltage/current measurements, mobile-phone charging, and component cost analysis.  
+  **Focus:** Solar PV · Portable energy storage · Experimental evaluation · Solar-powered USB charging
 
 ### Selected Academic Coursework & Energy Projects
 
