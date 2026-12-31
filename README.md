@@ -39,7 +39,7 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
 - **[VVER-1200 LOCA and Station Blackout Scenarios - PCTRAN](https://github.com/DilshadSultana/vver1200-loca-sbo-pctran)**  
   **Methods:** PCTRAN VVER-1200 · LOCA/SBO scenarios · Transient response · Safety-parameter comparison
 
-- **[VVER-1200 SBO Operation-Delay Study - PCTRAN](https://github.com/DilshadSultana/VVER1200-SBO-Operation-Delay)**  
+- **[VVER-1200 SBO Operation-Delay Study - PCTRAN (Project ongoing)](https://github.com/DilshadSultana/VVER1200-SBO-Operation-Delay)**  
   **Methods:** PCTRAN VVER-1200 · Station blackout · Operation-delay analysis · Transient response
 
   
@@ -51,7 +51,7 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
 
 ### Selected Academic Coursework & Energy Projects
 
-- **[Python-Based Energy and Exergy Analysis of a Recuperative Rankine Cycle](https://github.com/DilshadSultana/Python-Based-Energy-and-Exergy-Analysis-of-a-Recuperative-Rankine-Cycle)**  
+- **[Energetic and Exergetic Performance Analysis of a Recuperative Organic Rankine Cycle by Python](https://github.com/DilshadSultana/Python-Based-Energy-and-Exergy-Analysis-of-a-Recuperative-Rankine-Cycle)**  
   Course-based laboratory analysis using Python and CoolProp to model a recuperative Rankine cycle and evaluate thermodynamic properties, component energy balances, work output, heat transfer, and cycle performance. Presented as academic computational coursework rather than an independent research project.
 
 - **[Arduino Multi-Sensor Fire Alarm](https://github.com/DilshadSultana/Arduino-Multi-Sensor-Fire-Alarm)**  
@@ -94,7 +94,7 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
 <img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/ansys.svg" width="64" height="64" alt="ANSYS Workbench" title="ANSYS Workbench" />
 </p>
 
-<sub>Logo pending: PCTRAN</sub>
+<sub>Also used: PCTRAN</sub>
 
 ### Engineering Design & Modelling
 
@@ -110,7 +110,7 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
 <img src="https://raw.githubusercontent.com/DilshadSultana/DilshadSultana/main/assets/skills/solidworks.svg" width="64" height="64" alt="SOLIDWORKS" title="SOLIDWORKS" />
 </p>
 
-<sub>Logo pending: Siemens LOGO! Soft Comfort</sub>
+<sub>Also used: Siemens LOGO! Soft Comfort</sub>
 
 ### Solar Energy & Applications
 
@@ -146,11 +146,11 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
 
 **Production and Characterization of Biodiesel from Blended *Simmondsia chinensis* and *Sesbania cannabina* Oils**
 
-Accepted for presentation at **ICMIEE 2026**.
+Accepted for presentation and presented at **ICMIEE 2026**.
 
 
 
-## 05 / GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
   <sub>A visual snapshot of my public GitHub activity and the programming languages represented across my repositories.</sub>
