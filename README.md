@@ -59,13 +59,6 @@ My nuclear-related repositories document computational studies, simulation-based
 - **[Building Energy Performance Analysis](https://github.com/DilshadSultana/Scientific-Data-Analysis-and-Visualization/tree/main/building-energy-analysis)**  
   Visualization of solar gains and cooling-energy results across building-glazing configurations.
 
-## Conference Work
-
-- **Production and Characterization of Biodiesel from Blended *Simmondsia chinensis* and *Sesbania cannabina* Oils** — accepted for presentation at ICMIEE 2026.
-- **Construction and Performance Evaluation of Solar-Powered Portable Power** — accepted for presentation at ICMIEE 2026.
-
-Acceptance for presentation is not represented here as publication in conference proceedings.
-
 ## Technical Skills and Tools
 
 ### Programming and Scientific Computing
