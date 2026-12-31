@@ -28,24 +28,19 @@ I am an Energy Science and Engineering graduate from **Khulna University of Engi
 
 My nuclear-energy work focuses on reactor-physics calculations, reactor-system behaviour, accident-scenario analysis, and the operating flexibility of small modular reactors. The projects below cover benchmark-based Monte Carlo modelling, system-level performance analysis, and reactor safety studies.
 
-- **[OECD/NEA Burn-up Credit Benchmark- OpenMC](https://github.com/DilshadSultana/OECD-NEA-OpenMC-Subphase-I)**  
-  A computational study based on Sub-phase I of the OECD/NEA Burn-up Credit Benchmark Phase VIII. The model examines the reactivity effects of 25 burn-up-credit nuclides in a PWR fuel pin cell using OpenMC and ENDF/B-VIII.0, with results compared against published NEA benchmark values.  
+- **[OECD/NEA Burn-up Credit Benchmark- OpenMC](https://github.com/DilshadSultana/OECD-NEA-OpenMC-Subphase-I)**    
   **Methods:** OpenMC · Monte Carlo neutron transport · Reactivity analysis · Benchmark comparison
 
-- **[SMR Operating Flexibility- BWRX-300-Referenced Load-Following Dispatch Study](https://github.com/DilshadSultana/SMR-System-Performance)**  
-  A reproducible Python model investigating how minimum stable output and power-ramp constraints affect the ability of a 300 MWe BWRX-300-referenced unit to follow changing electricity-demand profiles. The study distinguishes published parameter descriptions from modelling assumptions and defines its system-level validation boundary.  
+- **[SMR Operating Flexibility- BWRX-300-Referenced Load-Following Dispatch Study](https://github.com/DilshadSultana/SMR-System-Performance)**   
   **Methods:** Python · Dynamic dispatch modelling · Sensitivity analysis · Model verification
 
-- **[Fuel-Pin Thermal Behaviour and Point Kinetics](https://github.com/DilshadSultana/Fuel-pin-Kinetics)**  
-  An early-stage modelling workspace intended to connect fuel-pin thermal behaviour with point-kinetics analysis. Implementation details and quantitative results will be added as the model is developed and checked.  
+- **[Fuel-Pin Thermal Behaviour and Point Kinetics](https://github.com/DilshadSultana/Fuel-pin-Kinetics)**    
   **Focus:** Fuel-pin thermal response · Point kinetics · Coupled reactor modelling
 
 - **[VVER-1200 LOCA and Station Blackout Scenarios - PCTRAN](https://github.com/DilshadSultana/vver1200-loca-sbo-pctran)**  
-  A KUET group simulation study comparing hot-leg and cold-leg loss-of-coolant accident scenarios in a VVER-1200 model under station-blackout conditions. The documented cases examine two break areas and compare selected fuel and cladding temperature responses over the simulated transient.  
   **Methods:** PCTRAN VVER-1200 · LOCA/SBO scenarios · Transient response · Safety-parameter comparison
 
 - **[VVER-1200 SBO Operation-Delay Study - PCTRAN](https://github.com/DilshadSultana/VVER1200-SBO-Operation-Delay)**  
-  A PCTRAN-based VVER-1200 station blackout simulation study focused on operation delay and the reactor-system transient response. The repository includes the manuscript, exported simulation data, original plot images, and supporting simulator files.  
   **Methods:** PCTRAN VVER-1200 · Station blackout · Operation-delay analysis · Transient response
 
   
@@ -53,7 +48,6 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
 ### Solar Energy & Applications
 
 - **[Solar-Powered Portable Power Bank](https://github.com/DilshadSultana/Solar-Powered-Portable-Power-Bank)**  
-  An undergraduate experimental prototype developed for ESE 3202, integrating a mini photovoltaic panel, lithium-ion battery cells, and a USB Type-C power-bank module. The project documents the prototype assembly and experimental observations, including sunlight conditions, battery-percentage changes, output voltage/current measurements, mobile-phone charging, and component cost analysis.  
   **Focus:** Solar PV · Portable energy storage · Experimental evaluation · Solar-powered USB charging
 
 ### Selected Academic Coursework & Energy Projects
