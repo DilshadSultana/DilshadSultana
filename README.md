@@ -51,10 +51,10 @@ My nuclear-energy work focuses on reactor-physics calculations, reactor-system b
 
 ### Selected Academic Coursework & Energy Projects
 
-- **[Energetic and Exergetic Performance Analysis of a Recuperative Organic Rankine Cycle by Python](https://github.com/DilshadSultana/Python-Based-Energy-and-Exergy-Analysis-of-a-Recuperative-Rankine-Cycle)**  
+- **[Energetic and Exergetic Performance Analysis of a Recuperative Organic Rankine Cycle by Python (ESE 4116)](https://github.com/DilshadSultana/Python-Based-Energy-and-Exergy-Analysis-of-a-Recuperative-Rankine-Cycle)**  
   Course-based laboratory analysis using Python and CoolProp to model a recuperative Rankine cycle and evaluate thermodynamic properties, component energy balances, work output, heat transfer, and cycle performance. Presented as academic computational coursework rather than an independent research project.
 
-- **[Arduino Multi-Sensor Fire Alarm](https://github.com/DilshadSultana/Arduino-Multi-Sensor-Fire-Alarm)**  
+- **[Arduino Multi-Sensor Fire Alarm (ESE 4126)](https://github.com/DilshadSultana/Arduino-Multi-Sensor-Fire-Alarm)**  
   Tinkercad-based Arduino Uno course project using MQ-2 gas/smoke sensing, temperature monitoring, an LCD, LED and buzzer. Includes the original circuit and simulation evidence, course report, and an improved firmware draft with a proposed heat-alert extension.
 
 ### Academic Writing & Technical Documentation
