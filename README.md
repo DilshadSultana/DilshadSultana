@@ -12,14 +12,6 @@
 
 I am a B.Sc. graduate in Energy Science and Engineering from **Khulna University of Engineering & Technology (KUET), Bangladesh**. My current graduate-research direction is **nuclear energy, with a primary interest in small modular reactors (SMRs)**. I also work on reactor-system modelling, transient analysis and hybrid energy applications.
 
-## Research Interests
-
-- Small modular reactors and nuclear power systems
-- Reactor-system performance and safety analysis
-- Reactor physics and computational modelling
-- Nuclear–renewable hybrid energy systems
-- Renewable energy and energy storage
-
 ## Research Repositories
 
 ### Nuclear Energy and Reactor Physics
